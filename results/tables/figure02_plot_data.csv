@@ -1,0 +1,21 @@
+﻿leaf_id,label,depth,residual,terms,any_support,primary_count,adjusted_primary_count,primary_share_all_docs,tied_primary_count,discordant_primary_count
+D02.1.2.4,finite element simulation / order reduction,4,False,9,492,33,113,0.0020004849660523764,8,4
+D04.7,multi-physic field / field coupling,2,False,19,495,33,80,0.0020004849660523764,1,4
+D02.3.1,fault prediction method / equipment fault,3,False,20,965,37,87,0.002242967992240543,4,10
+D04.1.4,pipe network / supply,3,False,17,669,37,96,0.002242967992240543,1,3
+D02.2.4,maintenance method / predictive maintenance,3,False,20,903,39,162,0.0023642095053346265,11,21
+D02.1.1.4,health state / health management,4,False,11,464,40,140,0.0024248302618816685,17,10
+D02.1.3.4,life cycle / cycle management,4,False,11,510,44,149,0.002667313288069835,4,2
+D03.3.3,scheduling method based / scheduling scheme,3,False,15,652,45,166,0.002727934044616877,12,20
+D03.2.2,production line / line based,3,False,20,889,46,82,0.0027885548011639186,8,19
+D02.2.1.1,state monitoring method / monitoring method based,4,False,13,1065,47,126,0.00284917555771096,8,11
+D04.3.3,power grid digital / grid digital twin,3,False,15,519,50,136,0.003031037827352085,3,7
+D02.1.1.1,evaluation method based / state evaluation,4,False,17,733,50,113,0.003031037827352085,15,22
+D04.3.2,power distribution network / network fault,3,False,18,737,59,160,0.0035766246362754607,2,12
+D02.1.3.2,life prediction / residual,4,False,13,676,65,112,0.003940349175557711,9,13
+D03.1.2.1,optimization method based / process optimization,4,False,25,1077,78,131,0.004728419010669253,16,40
+D03.4.4,machine tool / numerical control machine,3,False,12,382,78,112,0.004728419010669253,4,5
+D02.3.3,diagnosis method / fault diagnosis,3,False,17,663,106,178,0.006425800193986421,15,34
+D06,modeling method / digital twin modeling,1,False,58,1917,139,254,0.008426285160038797,0,68
+D02.5.1,early warning / warning method,3,False,27,937,189,235,0.011457322987390883,12,53
+D01,vehicle / layer,1,False,1844,16182,13881,1247,0.841476721629486,1049,12634

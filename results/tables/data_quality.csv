@@ -1,0 +1,11 @@
+﻿metric,value
+corpus_type,patent
+term_mode,text
+source_records,18834
+analysis_units,16496
+duplicate_rows_removed,2338
+author_keyword_coverage,0.0
+missing_title,0
+missing_abstract,22
+missing_publication_year,0
+missing_cpc,3196

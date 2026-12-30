@@ -1,0 +1,3801 @@
+﻿term_id,term,document_frequency,untruncated_df,word_count
+0,ability,25,164,1
+1,abnormal,222,1049,1
+2,abnormal condition,34,68,2
+3,abnormal data,42,90,2
+4,abnormal event,30,61,2
+5,abnormal state,35,94,2
+6,abnormality,32,74,1
+7,abnormity,73,293,1
+8,abrasion,39,73,1
+9,absolute,22,49,1
+10,abstract,35,46,1
+11,accelerated,31,62,1
+12,acceleration,32,114,1
+13,access,134,338,1
+14,access control,28,33,2
+15,accessed,34,65,1
+16,accessing,23,108,1
+17,accessory,22,25,1
+18,accident,45,180,1
+19,accordance,46,54,1
+20,accordingly,38,80,1
+21,account,38,56,1
+22,accounting,23,27,1
+23,accumulated,33,116,1
+24,accumulation,26,131,1
+25,accuracy,31,1830,1
+26,accurate,33,1560,1
+27,accurate prediction,12,114,2
+28,accurately,30,1102,1
+29,achieve,19,248,1
+30,achieved,26,2227,1
+31,achieving,24,159,1
+32,acoustic,43,57,1
+33,acquire,23,247,1
+34,acquired,46,790,1
+35,acquired data,24,105,2
+36,acquiring,18,2234,1
+37,acquiring data,13,82,2
+38,acquiring multi-source,12,81,2
+39,acquiring operation,19,95,2
+40,acquiring real-time,15,187,2
+41,acquisition,156,2027,1
+42,acquisition device,39,55,2
+43,acquisition equipment,36,47,2
+44,acquisition layer,37,50,2
+45,acquisition method,42,45,2
+46,acquisition module,130,757,2
+47,acquisition unit,65,128,2
+48,action,191,629,1
+49,active,77,292,1
+50,activity,57,124,1
+51,actual,118,1827,1
+52,actual data,38,59,2
+53,actual measurement,33,157,2
+54,actual measurement data,30,51,3
+55,actual operation,39,220,2
+56,actual operation data,25,47,3
+57,actual physical,33,60,2
+58,actual production,26,124,2
+59,actually,42,225,1
+60,actually measured,43,166,2
+61,actuator,37,60,1
+62,adapt,12,186,1
+63,adaptability,19,297,1
+64,adaptation,46,195,1
+65,adapted,23,60,1
+66,adaptive,154,738,1
+67,adaptive control,32,47,2
+68,adaptively,7,138,1
+69,added,17,122,1
+70,adding,36,172,1
+71,addition,37,164,1
+72,additional,34,53,1
+73,additive,49,53,1
+74,additive manufacturing,34,34,2
+75,address,41,49,1
+76,adjacent,28,172,1
+77,adjust,24,281,1
+78,adjustable,27,43,1
+79,adjusted,41,706,1
+80,adjusting,79,758,1
+81,adjustment,134,1004,1
+82,adopt,20,173,1
+83,adopted,32,635,1
+84,adopting,36,1044,1
+85,advance,37,426,1
+86,advanced,33,193,1
+87,adversarial,37,92,1
+88,adversarial network,25,62,2
+89,aerial,206,294,1
+90,aerial vehicle,188,263,2
+91,aerial vehicle cluster,18,19,3
+92,aero-engine,67,74,1
+93,affair,41,49,1
+94,affected,22,104,1
+95,agent,183,402,1
+96,aggregation,41,149,1
+97,aging,62,148,1
+98,agricultural,62,94,1
+99,agv,49,62,1
+100,ai,267,391,1
+101,aiming,30,166,1
+102,air,184,323,1
+103,air conditioner,36,41,2
+104,air conditioning,26,31,2
+105,aircraft,92,113,1
+106,airflow,27,34,1
+107,airport,47,47,1
+108,airspace,20,24,1
+109,alarm,127,450,1
+110,alarm information,38,52,2
+111,algorithm,105,2236,1
+112,algorithm based,17,120,2
+113,alignment,63,378,1
+114,all-in-one,14,14,1
+115,allocation,105,287,1
+116,allocation method,33,34,2
+117,allow,52,79,1
+118,alloy,30,36,1
+119,alternative,39,45,1
+120,aluminum,34,36,1
+121,amplitude,22,107,1
+122,analog,43,121,1
+123,analog simulation,40,77,2
+124,analogue,51,122,1
+125,analogue simulation,46,122,2
+126,analyz,24,186,1
+127,analyzing,75,1009,1
+128,anchor,38,74,1
+129,anchor point,35,50,2
+130,anchoring,25,33,1
+131,ancient,14,14,1
+132,angle,119,388,1
+133,angular,24,37,1
+134,animal,19,19,1
+135,animation,44,74,1
+136,anomaly,112,300,1
+137,anomaly detection,55,142,2
+138,antenna,22,24,1
+139,api,29,40,1
+140,appearance,40,57,1
+141,applicability,27,69,1
+142,application layer,60,150,2
+143,application method,33,33,2
+144,application scene,46,111,2
+145,application service,43,69,2
+146,applied,80,560,1
+147,apply,46,74,1
+148,applying,50,286,1
+149,ar,62,102,1
+150,arc,29,34,1
+151,arch,14,14,1
+152,architecture,140,490,1
+153,archive,24,31,1
+154,area,322,1317,1
+155,area based,23,54,2
+156,areas,52,217,1
+157,arm,113,163,1
+158,arrangement,80,235,1
+159,arranging,17,158,1
+160,array,55,177,1
+161,arrival,31,47,1
+162,artificial,165,516,1
+163,artificial intelligence,139,413,2
+164,aspect,62,251,1
+165,assembled,28,58,1
+166,assembling,65,117,1
+167,assembly line,31,36,2
+168,assembly process,55,76,2
+169,assembly workshop,21,22,2
+170,assessment,168,389,1
+171,assessment method,85,94,2
+172,assessment method based,34,37,3
+173,asset,178,262,1
+174,asset management,41,45,2
+175,assimilation,25,93,1
+176,assist,35,60,1
+177,assistance,28,53,1
+178,assisted,38,101,1
+179,associated,182,581,1
+180,associating,19,146,1
+181,association,139,549,1
+182,association relationship,34,84,2
+183,asynchronous,33,56,1
+184,atlas,30,44,1
+185,attack,53,66,1
+186,attention,46,206,1
+187,attention mechanism,21,100,2
+188,attenuation,37,142,1
+189,attitude,58,127,1
+190,attribute,158,632,1
+191,attribute data,36,62,2
+192,attribute information,40,72,2
+193,audio,27,31,1
+194,augmented,58,95,1
+195,augmented reality,55,81,2
+196,authentication,36,41,1
+197,authenticity,20,102,1
+198,authority,32,61,1
+199,automated,44,49,1
+200,automatic,263,804,1
+201,automatic control,30,70,2
+202,automatic driving,60,74,2
+203,automatic production,18,20,2
+204,automatically,71,598,1
+205,automation,51,282,1
+206,automobile,109,132,1
+207,autonomous,113,225,1
+208,auxiliary,120,261,1
+209,availability,33,59,1
+210,available,42,75,1
+211,avatar,24,24,1
+212,average,30,120,1
+213,aviation,34,38,1
+214,avoid,26,71,1
+215,avoidance,45,96,1
+216,avoided,15,628,1
+217,awareness,37,57,1
+218,axial,25,42,1
+219,axis,31,103,1
+220,background,49,123,1
+221,balance,41,222,1
+222,ball,23,29,1
+223,band,31,39,1
+224,bandwidth,27,67,1
+225,bar,27,29,1
+226,barrier,25,52,1
+227,base,189,592,1
+228,base plate,26,34,2
+229,base station,48,75,2
+230,baseline,27,94,1
+231,basic,156,592,1
+232,basic data,61,139,2
+233,basic information,39,72,2
+234,basin,68,86,1
+235,basis,66,1091,1
+236,batch,45,127,1
+237,battery,191,235,1
+238,battery pack,26,36,2
+239,bayesian,36,133,1
+240,bayesian network,24,42,2
+241,beam,58,88,1
+242,bearing,129,214,1
+243,bearing fault,23,28,2
+244,bearing fault diagnosis,21,25,3
+245,bed,37,47,1
+246,behavior,250,766,1
+247,behavior data,39,61,2
+248,beidou,20,23,1
+249,belong,3,2350,1
+250,belt,46,70,1
+251,bending,29,37,1
+252,benefit,22,144,1
+253,better,19,243,1
+254,bidirectional,64,305,1
+255,big,94,214,1
+256,big data,87,205,2
+257,bim,150,294,1
+258,binding,56,200,1
+259,biological,45,58,1
+260,blade,64,75,1
+261,blank,27,48,1
+262,blast,22,24,1
+263,blast furnace,19,19,2
+264,blasting,15,16,1
+265,blind,29,70,1
+266,block,159,338,1
+267,block chain,68,125,2
+268,blockchain,28,30,1
+269,blood,38,42,1
+270,blood vessel,14,14,2
+271,board,59,78,1
+272,boiler,38,43,1
+273,bolt,28,38,1
+274,book,17,27,1
+275,bottleneck,26,76,1
+276,bound,22,88,1
+277,boundary,121,518,1
+278,boundary condition,35,158,2
+279,bounding,24,36,1
+280,bounding box,23,34,2
+281,box,138,220,1
+282,brain,36,39,1
+283,brake,32,37,1
+284,braking,25,33,1
+285,branch,52,88,1
+286,break,33,70,1
+287,breaker,20,23,1
+288,breeding,24,25,1
+289,bridge,169,207,1
+290,bridge construction,31,40,2
+291,bridge digital,31,38,2
+292,bridge digital twin,26,27,3
+293,bridge structure,24,29,2
+294,broken,12,136,1
+295,buffer,31,64,1
+296,build,37,101,1
+297,building,459,1820,1
+298,building construction,44,64,2
+299,building data,42,53,2
+300,building digital,65,84,2
+301,building digital twin,42,46,3
+302,building digital twinning,29,39,3
+303,building energy,44,59,2
+304,building energy consumption,27,33,3
+305,building equipment,21,22,2
+306,building information,51,125,2
+307,building information modeling,39,48,3
+308,building method,39,46,2
+309,building module,35,112,2
+310,building structure,30,43,2
+311,built,34,245,1
+312,bus,48,86,1
+313,business,139,315,1
+314,cabin,51,62,1
+315,cabinet,72,87,1
+316,cable,108,138,1
+317,cache,36,52,1
+318,cad,50,61,1
+319,calculate,24,298,1
+320,calculated,32,685,1
+321,calculating,55,1507,1
+322,calculation,157,1534,1
+323,calculation efficiency,20,65,2
+324,calculation method,53,73,2
+325,calculation module,39,139,2
+326,calculation result,35,104,2
+327,calculation unit,33,45,2
+328,calibrated,28,123,1
+329,calibrating,21,112,1
+330,calibration,120,451,1
+331,calibration method,34,41,2
+332,called,17,93,1
+333,calling,41,300,1
+334,camera,180,413,1
+335,cameras,40,58,1
+336,campus,26,28,1
+337,candidate,150,362,1
+338,cantilever,17,17,1
+339,capability,74,936,1
+340,capable,47,269,1
+341,capacity,95,401,1
+342,capture,38,120,1
+343,captured,33,137,1
+344,capturing,27,100,1
+345,car,34,38,1
+346,carbon,143,177,1
+347,carbon emission,84,117,2
+348,card,35,37,1
+349,cargo,56,78,1
+350,carried,29,1972,1
+351,carrier,51,80,1
+352,carry,46,728,1
+353,carrying,43,2399,1
+354,cascade,24,39,1
+355,case,46,85,1
+356,casting,42,47,1
+357,category,41,106,1
+358,causal,77,166,1
+359,cause,68,176,1
+360,caused,25,767,1
+361,cavity,43,82,1
+362,cell,79,107,1
+363,center,191,466,1
+364,central,85,192,1
+365,central control,37,46,2
+366,centralized,40,103,1
+367,centralized control,17,22,2
+368,centrifugal,20,24,1
+369,certain,22,172,1
+370,chain,200,436,1
+371,chamber,35,43,1
+372,change,147,1511,1
+373,change rate,21,69,2
+374,change trend,33,109,2
+375,changed,22,116,1
+376,changing,27,134,1
+377,channel,178,420,1
+378,character,27,42,1
+379,characteristic,176,1505,1
+380,characteristic data,45,84,2
+381,characteristic parameter,57,117,2
+382,characteristic value,28,38,2
+383,characterization,41,88,1
+384,charge,32,47,1
+385,charging,76,108,1
+386,charging pile,20,24,2
+387,charging station,12,13,2
+388,chart,33,59,1
+389,chassis,26,27,1
+390,check,27,140,1
+391,checked,30,77,1
+392,checking,46,134,1
+393,chemical,70,121,1
+394,chinese,16,17,1
+395,chip,45,69,1
+396,circuit,108,177,1
+397,circuit board,22,22,2
+398,circuit breaker,20,23,2
+399,circulating,21,37,1
+400,circulation,40,118,1
+401,city,191,260,1
+402,city management,25,26,2
+403,civil,23,29,1
+404,clamp,25,30,1
+405,clamping,51,87,1
+406,class,38,51,1
+407,classification,80,267,1
+408,classified,34,96,1
+409,classifying,26,122,1
+410,clean,23,41,1
+411,cleaning,54,203,1
+412,client,96,155,1
+413,clinical,51,66,1
+414,clock,24,31,1
+415,close,23,69,1
+416,closed,32,319,1
+417,closed loop,21,276,2
+418,closed-loop,99,874,1
+419,closed-loop control,28,202,2
+420,closed-loop management,22,77,2
+421,closed-loop optimization,20,104,2
+422,cloud,377,1190,1
+423,cloud data,111,259,2
+424,cloud digital,28,36,2
+425,cloud edge,41,58,2
+426,cloud picture,33,48,2
+427,cloud platform,70,131,2
+428,cloud rendering,21,26,2
+429,cloud server,54,97,2
+430,cluster,120,212,1
+431,clustering,53,140,1
+432,coal,139,164,1
+433,coal mining,43,49,2
+434,coal mining face,19,20,3
+435,coating,42,43,1
+436,code,132,235,1
+437,coding,47,184,1
+438,coefficient,187,611,1
+439,cognitive,53,76,1
+440,cold,50,72,1
+441,collaboration,78,234,1
+442,collaborative,304,878,1
+443,collaborative management,54,81,2
+444,collaborative operation,41,53,2
+445,collaborative optimization,60,175,2
+446,collaborative scheduling,31,69,2
+447,collect,22,460,1
+448,collected,37,1489,1
+449,collected data,33,199,2
+450,collecting,17,1995,1
+451,collecting data,19,100,2
+452,collecting multi-source,5,138,2
+453,collecting real-time,19,96,2
+454,collection,115,749,1
+455,collection module,34,215,2
+456,collection unit,43,63,2
+457,collision,74,173,1
+458,collision detection,23,50,2
+459,color,55,111,1
+460,column,45,72,1
+461,combat,24,26,1
+462,combination,45,1771,1
+463,combine,25,76,1
+464,combined,57,771,1
+465,combining,35,815,1
+466,combustion,46,54,1
+467,comfort,27,51,1
+468,command,83,148,1
+469,commercial,34,36,1
+470,common,34,81,1
+471,communicate,38,57,1
+472,communication,322,1255,1
+473,communication connection,36,155,2
+474,communication module,62,130,2
+475,communication network,78,124,2
+476,communication protocol,23,71,2
+477,community,48,50,1
+478,compare,28,90,1
+479,compared,26,524,1
+480,comparing,23,559,1
+481,comparison,73,401,1
+482,comparison result,22,93,2
+483,compensation,153,419,1
+484,compensation method,38,39,2
+485,complete,45,564,1
+486,completed,25,537,1
+487,completely,25,83,1
+488,completing,26,254,1
+489,completion,36,112,1
+490,complex,143,899,1
+491,complex environment,25,66,2
+492,complex equipment,33,40,2
+493,complex working,11,70,2
+494,complex working condition,15,67,3
+495,complexity,15,142,1
+496,compliance,41,82,1
+497,composed,25,183,1
+498,composite,81,153,1
+499,composite material,27,30,2
+500,comprehensive,137,956,1
+501,comprehensive energy,26,35,2
+502,comprehensive evaluation,32,73,2
+503,comprehensively,22,387,1
+504,comprehensiveness,22,71,1
+505,compressed,29,51,1
+506,compression,46,109,1
+507,compressor,32,35,1
+508,computational,40,60,1
+509,computer,285,758,1
+510,computer equipment,74,89,2
+511,computer program,87,147,2
+512,computer program product,65,97,3
+513,computer-implemented,54,69,1
+514,computer-implemented method,50,56,2
+515,computer-readable,43,46,1
+516,computing,237,640,1
+517,computing device,60,72,2
+518,computing node,30,69,2
+519,computing platform,23,28,2
+520,computing power,44,100,2
+521,computing resource,24,38,2
+522,computing resources,32,62,2
+523,concentration,68,176,1
+524,concrete,52,75,1
+525,condition,95,3065,1
+526,condition data,50,117,2
+527,condition parameter,33,66,2
+528,conditioner,36,42,1
+529,conditioning,27,36,1
+530,conduct,29,65,1
+531,conducted,31,354,1
+532,conduction,34,82,1
+533,confidence,54,180,1
+534,confidence coefficient,24,62,2
+535,configuration,218,594,1
+536,configuration information,36,44,2
+537,configuration method,27,28,2
+538,configured,190,384,1
+539,configuring,34,168,1
+540,conflict,67,219,1
+541,congestion,48,82,1
+542,connecting,68,231,1
+543,connection,156,696,1
+544,conservancy,122,184,1
+545,conservancy project,38,68,2
+546,conservation,26,80,1
+547,consider,23,66,1
+548,considered,20,236,1
+549,considering,34,152,1
+550,consistency,78,535,1
+551,consistency verification,26,58,2
+552,consistent,27,229,1
+553,constant,30,51,1
+554,constraint,129,917,1
+555,constraint condition,28,135,2
+556,construct,27,880,1
+557,constructed,16,2305,1
+558,constructed based,18,230,2
+559,constructed digital,32,68,2
+560,constructing digital,62,81,2
+561,constructing digital twin,52,60,3
+562,construction,648,2481,1
+563,construction data,39,59,2
+564,construction efficiency,22,106,2
+565,construction equipment,22,28,2
+566,construction management,41,71,2
+567,construction method,583,727,2
+568,construction method based,136,161,3
+569,construction module,81,429,2
+570,construction monitoring,30,42,2
+571,construction period,30,46,2
+572,construction process,72,200,2
+573,construction progress,46,69,2
+574,construction quality,33,44,2
+575,construction safety,35,70,2
+576,construction site,82,137,2
+577,construction unit,41,64,2
+578,consumption,219,759,1
+579,consumption data,32,63,2
+580,consumption optimization,31,47,2
+581,consumption prediction,28,39,2
+582,contact,58,142,1
+583,container,72,88,1
+584,content,129,319,1
+585,context,47,80,1
+586,continuity,15,124,1
+587,continuous,99,540,1
+588,continuous casting,15,17,2
+589,continuously,35,447,1
+590,contour,30,79,1
+591,contract,37,61,1
+592,contribution,29,71,1
+593,control algorithm,34,64,2
+594,control center,43,57,2
+595,control data,33,49,2
+596,control decision,32,68,2
+597,control device,55,70,2
+598,control digital,22,24,2
+599,control equipment,37,48,2
+600,control instruction,137,532,2
+601,control layer,37,67,2
+602,control logic,34,50,2
+603,control machine,67,95,2
+604,control machine tool,71,94,3
+605,control machining,20,28,2
+606,control method,743,978,2
+607,control method based,210,274,3
+608,control module,120,446,2
+609,control optimization,32,45,2
+610,control parameter,64,151,2
+611,control platform,60,82,2
+612,control precision,28,83,2
+613,control scheme,32,60,2
+614,control signal,43,81,2
+615,control strategy,101,326,2
+616,control unit,75,169,2
+617,controlled,49,408,1
+618,controller,161,399,1
+619,controlling,90,505,1
+620,convenience,27,74,1
+621,conveniently,27,233,1
+622,convergence,35,140,1
+623,conversion,74,394,1
+624,convert,20,95,1
+625,converted,26,270,1
+626,converter,69,86,1
+627,converting,20,338,1
+628,conveying,61,99,1
+629,conveyor,30,34,1
+630,convolution,25,52,1
+631,convolutional,30,113,1
+632,convolutional neural,27,66,2
+633,convolutional neural network,31,63,3
+634,cooling,82,138,1
+635,cooperation,100,410,1
+636,cooperative,193,495,1
+637,cooperative control,95,166,2
+638,cooperative control method,49,49,3
+639,cooperative scheduling,34,43,2
+640,cooperatively,19,79,1
+641,coordinate,198,618,1
+642,coordinated,25,66,1
+643,coordination,34,97,1
+644,copper,15,17,1
+645,core,95,400,1
+646,correct,18,134,1
+647,corrected,74,436,1
+648,correcting,18,370,1
+649,correction,174,951,1
+650,correction method,52,56,2
+651,correction module,30,74,2
+652,correlation,83,332,1
+653,correspond,53,154,1
+654,correspondence,23,73,1
+655,corresponding,124,2999,1
+656,corresponding digital,31,114,2
+657,corresponding relation,21,58,2
+658,correspondingly,20,108,1
+659,corrosion,41,48,1
+660,cost,79,1277,1
+661,counting,13,61,1
+662,coupled,41,139,1
+663,coupling,172,968,1
+664,coupling digital,41,50,2
+665,coupling simulation,30,92,2
+666,cover,41,101,1
+667,coverage,34,166,1
+668,covering,11,109,1
+669,crack,54,84,1
+670,crane,69,81,1
+671,create,58,137,1
+672,created,52,163,1
+673,creating,120,374,1
+674,creation,68,106,1
+675,credibility,58,177,1
+676,credible,28,80,1
+677,criterion,26,63,1
+678,critical,36,70,1
+679,crop,66,75,1
+680,crop growth,27,32,2
+681,cross,20,98,1
+682,cross-domain,47,81,1
+683,crossing,15,98,1
+684,crowd,24,32,1
+685,cultivation,25,28,1
+686,cultural,28,33,1
+687,cultural relic,13,14,2
+688,current,160,1522,1
+689,current moment,42,94,2
+690,current operation,32,62,2
+691,current state,46,134,2
+692,curtain,15,15,1
+693,curve,108,266,1
+694,curved,28,46,1
+695,curved surface,27,41,2
+696,customer,43,58,1
+697,customization,26,32,1
+698,customized,39,65,1
+699,cutter,49,74,1
+700,cutting,105,156,1
+701,cutting machine,13,15,2
+702,cycle,226,601,1
+703,cycle management,78,108,2
+704,cycle management method,28,28,3
+705,cylinder,48,72,1
+706,daily,34,64,1
+707,dam,55,65,1
+708,damage,163,348,1
+709,damping,26,51,1
+710,danger,43,124,1
+711,dangerous,50,85,1
+712,data access,37,62,2
+713,data acquired,12,164,2
+714,data acquisition,140,1435,2
+715,data acquisition method,28,31,3
+716,data acquisition module,123,550,3
+717,data acquisition unit,52,89,3
+718,data assimilation,31,58,2
+719,data associated,51,62,2
+720,data association,30,46,2
+721,data based,43,251,2
+722,data center,78,112,2
+723,data cleaning,25,66,2
+724,data collected,26,207,2
+725,data collection,61,435,2
+726,data collection module,30,159,3
+727,data communication,38,66,2
+728,data connection,31,47,2
+729,data corresponding,40,181,2
+730,data display,31,54,2
+731,data driving,77,292,2
+732,data feature,30,50,2
+733,data flow,33,115,2
+734,data fusion,129,504,2
+735,data fusion method,22,26,3
+736,data generated,37,124,2
+737,data generation,38,58,2
+738,data information,101,224,2
+739,data integration,49,92,2
+740,data interaction,48,237,2
+741,data interface,32,64,2
+742,data layer,62,118,2
+743,data management,78,186,2
+744,data mapping,30,95,2
+745,data monitoring,43,77,2
+746,data packet,44,73,2
+747,data platform,61,77,2
+748,data point,39,51,2
+749,data preprocessing,30,150,2
+750,data processing,161,1084,2
+751,data processing method,81,90,3
+752,data processing module,64,199,3
+753,data quality,35,51,2
+754,data security,37,44,2
+755,data sensing,42,63,2
+756,data sequence,25,36,2
+757,data set,230,846,2
+758,data source,40,112,2
+759,data sources,40,75,2
+760,data storage,60,219,2
+761,data storage module,47,63,3
+762,data stream,68,156,2
+763,data structure,47,70,2
+764,data support,19,116,2
+765,data synchronization,44,104,2
+766,data transmission,101,369,2
+767,data transmission module,39,64,3
+768,data twinning,39,66,2
+769,data type,30,46,2
+770,data visualization,47,81,2
+771,data-driven,39,131,1
+772,database,228,842,1
+773,dataset,44,46,1
+774,dc,17,23,1
+775,debugging,119,199,1
+776,debugging method,35,35,2
+777,decision,145,1708,1
+778,decision making,33,311,2
+779,decision module,26,127,2
+780,decision optimization,43,73,2
+781,decision support,38,217,2
+782,decision-making,195,416,1
+783,decision-making layer,34,51,2
+784,decision-making method,76,79,2
+785,decision-making method based,30,33,3
+786,decomposition,23,134,1
+787,decoupling,28,97,1
+788,deduced,19,75,1
+789,deducing,5,111,1
+790,deduction,185,574,1
+791,deduction method,46,47,2
+792,deduction module,29,55,2
+793,deduction result,31,55,2
+794,deep,173,843,1
+795,deep fusion,22,77,2
+796,deep learning,94,348,2
+797,deep neural,27,52,2
+798,deep neural network,31,50,3
+799,deep reinforcement,45,123,2
+800,deep reinforcement learning,45,123,3
+801,deeply,15,126,1
+802,defect,121,465,1
+803,defense,41,53,1
+804,defined,39,131,1
+805,defining,40,208,1
+806,definition,39,89,1
+807,deformation,136,287,1
+808,degradation,124,308,1
+809,degree,133,935,1
+810,degrees,30,52,1
+811,delay,92,416,1
+812,delivery,54,102,1
+813,dem,27,29,1
+814,demand,157,451,1
+815,demand prediction,35,44,2
+816,density,61,177,1
+817,department,28,47,1
+818,depend,7,150,1
+819,dependence,18,134,1
+820,dependency,28,82,1
+821,depending,25,68,1
+822,deployed,27,226,1
+823,deploying,20,238,1
+824,deployment,80,252,1
+825,deposition,29,35,1
+826,depot,11,11,1
+827,depth,67,221,1
+828,der,25,25,1
+829,description,74,159,1
+830,design,341,1009,1
+831,design method,118,127,2
+832,design method based,41,42,3
+833,design parameter,43,54,2
+834,design scheme,38,57,2
+835,designed,34,209,1
+836,designing,56,219,1
+837,detailed,32,63,1
+838,detect,39,128,1
+839,detected,35,335,1
+840,detecting,54,245,1
+841,detection,377,1344,1
+842,detection data,38,82,2
+843,detection device,33,40,2
+844,detection method,154,177,2
+845,detection method based,52,61,3
+846,detection module,55,92,2
+847,detection result,43,110,2
+848,detection unit,31,44,2
+849,detector,33,41,1
+850,determination,66,152,1
+851,determine,81,482,1
+852,determined,92,747,1
+853,determined based,25,88,2
+854,determining,122,1800,1
+855,developed,33,85,1
+856,developing,37,55,1
+857,development,154,495,1
+858,deviation,180,1045,1
+859,deviation degree,28,61,2
+860,deviation value,39,61,2
+861,device based,481,839,2
+862,diagnosing,33,48,1
+863,diagnosis,414,845,1
+864,diagnosis method,210,228,2
+865,diagnosis method based,87,100,3
+866,diagnosis module,34,58,2
+867,diagnosis result,29,94,2
+868,diagnostic,26,30,1
+869,diagram,92,265,1
+870,die,48,58,1
+871,diesel,30,33,1
+872,diesel engine,28,30,2
+873,difference,109,578,1
+874,difference value,34,95,2
+875,different,131,1557,1
+876,different type,34,81,2
+877,different working,19,103,2
+878,different working condition,25,91,3
+879,differential,41,176,1
+880,difficult,20,453,1
+881,difficulty,23,192,1
+882,diffusion,42,118,1
+883,digital management,35,64,2
+884,digital modeling,31,74,2
+885,digital representation,37,43,2
+886,digital simulation,32,73,2
+887,digital space,52,145,2
+888,digital twin application,56,70,3
+889,digital twin architecture,33,38,3
+890,digital twin base,33,38,3
+891,digital twin based,119,161,3
+892,digital twin basin,22,23,3
+893,digital twin city,60,64,3
+894,digital twin cloud,32,36,3
+895,digital twin construction,66,80,3
+896,digital twin control,39,41,3
+897,digital twin data,142,201,3
+898,digital twin drive,73,78,3
+899,digital twin driving,33,43,3
+900,digital twin engine,47,72,3
+901,digital twin environment,65,120,3
+902,digital twin equipment,34,38,3
+903,digital twin factory,44,48,3
+904,digital twin hydraulic,30,31,3
+905,digital twin intelligent,51,58,3
+906,digital twin management,58,78,3
+907,digital twin map,22,24,3
+908,digital twin modeling,263,446,3
+909,digital twin module,59,121,3
+910,digital twin monitoring,40,45,3
+911,digital twin network,84,111,3
+912,digital twin object,28,30,3
+913,digital twin operation,47,54,3
+914,digital twin power,49,65,3
+915,digital twin production,28,33,3
+916,digital twin scene,67,116,3
+917,digital twin server,36,40,3
+918,digital twin service,47,53,3
+919,digital twin simulation,129,211,3
+920,digital twin smart,32,34,3
+921,digital twin space,53,80,3
+922,digital twin three-dimensional,51,76,3
+923,digital twin vehicle,16,17,3
+924,digital twin virtual,67,144,3
+925,digital twin water,24,32,3
+926,digital twin workshop,62,69,3
+927,digital twin-based,189,233,2
+928,digital twin-driven,188,228,2
+929,digital twinborn data,31,48,3
+930,digital twinborn modeling,26,110,3
+931,digital twinborn platform,33,78,3
+932,digital twinborn scene,32,91,3
+933,digital twinborn simulation,38,170,3
+934,digital twinborn technology,21,219,3
+935,digital twinning application,48,84,3
+936,digital twinning construction,99,151,3
+937,digital twinning control,33,51,3
+938,digital twinning data,35,63,3
+939,digital twinning driven,27,47,3
+940,digital twinning dynamic,34,42,3
+941,digital twinning intelligent,36,51,3
+942,digital twinning management,36,41,3
+943,digital twinning method,283,314,3
+944,digital twinning modeling,60,221,3
+945,digital twinning module,44,145,3
+946,digital twinning monitoring,35,40,3
+947,digital twinning optimization,24,25,3
+948,digital twinning platform,33,115,3
+949,digital twinning processing,28,31,3
+950,digital twinning real-time,28,34,3
+951,digital twinning scene,73,179,3
+952,digital twinning simulation,41,116,3
+953,digital twinning technology,324,1115,3
+954,digital twinning three-dimensional,32,59,3
+955,digital twinning virtual,46,98,3
+956,digital twinning-based,207,902,2
+957,digital twinning-based power,34,67,3
+958,digital twinning-oriented,72,88,2
+959,digital-twin,36,36,1
+960,digitization,30,106,1
+961,dimension,88,403,1
+962,dimension reduction,29,65,2
+963,direct,34,109,1
+964,directed,43,75,1
+965,direction,76,357,1
+966,directly,23,229,1
+967,disassembling,19,31,1
+968,disassembly,25,39,1
+969,disaster,101,165,1
+970,disc,35,40,1
+971,discharge,47,94,1
+972,discharging,33,61,1
+973,discrete,55,170,1
+974,disease,58,82,1
+975,dispatching,77,125,1
+976,displacement,85,224,1
+977,display,258,1294,1
+978,display device,36,41,2
+979,display method,66,68,2
+980,display module,60,178,2
+981,display screen,40,53,2
+982,displayed,64,426,1
+983,displaying,54,508,1
+984,dissipation,51,100,1
+985,distance,66,293,1
+986,distortion,20,101,1
+987,distributed,131,467,1
+988,distributing,16,79,1
+989,distribution,337,1453,1
+990,distribution data,36,76,2
+991,distribution network,142,166,2
+992,distribution network fault,22,27,3
+993,district,22,23,1
+994,disturbance,97,285,1
+995,divided,15,217,1
+996,dividing,26,353,1
+997,division,46,208,1
+998,docking,22,34,1
+999,document,40,46,1
+1000,does,15,267,1
+1001,domain,143,363,1
+1002,door,40,57,1
+1003,double,21,64,1
+1004,downstream,25,55,1
+1005,drainage,95,142,1
+1006,drainage basin,50,70,2
+1007,drawing,71,225,1
+1008,drift,44,130,1
+1009,drill,32,36,1
+1010,drilling,80,115,1
+1011,drive,101,382,1
+1012,driven,106,496,1
+1013,driver,46,65,1
+1014,driving,274,1292,1
+1015,driving method,35,36,2
+1016,drone,29,30,1
+1017,drop,22,37,1
+1018,drug,30,32,1
+1019,drying,27,29,1
+1020,dt,61,77,1
+1021,duration,41,126,1
+1022,dust,47,66,1
+1023,dyeing,10,10,1
+1024,dynamic adjustment,26,99,2
+1025,dynamic calibration,33,43,2
+1026,dynamic change,25,101,2
+1027,dynamic characteristic,34,68,2
+1028,dynamic correction,30,55,2
+1029,dynamic coupling,28,52,2
+1030,dynamic data,66,141,2
+1031,dynamic digital,57,113,2
+1032,dynamic digital twin,31,42,3
+1033,dynamic digital twinborn,29,53,3
+1034,dynamic digital twinning,27,33,3
+1035,dynamic evaluation,34,67,2
+1036,dynamic evolution,37,80,2
+1037,dynamic mapping,34,79,2
+1038,dynamic modeling,41,66,2
+1039,dynamic monitoring,39,89,2
+1040,dynamic optimization,67,182,2
+1041,dynamic optimization method,32,32,3
+1042,dynamic prediction,31,57,2
+1043,dynamic regulation,28,35,2
+1044,dynamic response,31,94,2
+1045,dynamic scheduling,58,84,2
+1046,dynamic simulation,59,211,2
+1047,dynamic updating,32,84,2
+1048,dynamically,27,1215,1
+1049,dynamically adjusted,9,146,2
+1050,dynamically adjusting,12,129,2
+1051,dynamically updated,20,64,2
+1052,dynamically updating,20,76,2
+1053,early,286,1502,1
+1054,early warning,365,1401,2
+1055,early warning information,36,133,3
+1056,early warning method,199,203,3
+1057,early warning module,28,132,3
+1058,early warning signal,24,73,3
+1059,early warning threshold,20,47,3
+1060,earth,29,38,1
+1061,ecological,66,97,1
+1062,ecological environment,19,23,2
+1063,economic,23,144,1
+1064,economic benefit,27,69,2
+1065,ecosystem,25,26,1
+1066,edge,301,882,1
+1067,edge calculation,41,129,2
+1068,edge computing,73,212,2
+1069,edge computing node,33,57,3
+1070,edge network,24,26,2
+1071,edge node,24,56,2
+1072,edge server,39,62,2
+1073,editing,55,74,1
+1074,education,30,37,1
+1075,effective,64,359,1
+1076,effectively,16,1540,1
+1077,effectively avoided,18,75,2
+1078,effectively improved,10,414,2
+1079,effectively reduced,9,155,2
+1080,effectiveness,21,155,1
+1081,efficiency optimization,44,53,2
+1082,efficient,52,661,1
+1083,efficiently,23,190,1
+1084,eine,24,24,1
+1085,elastic,37,87,1
+1086,electric,269,552,1
+1087,electric energy,28,45,2
+1088,electric power,128,211,2
+1089,electric power communication,15,16,3
+1090,electric vehicle,26,33,2
+1091,electrical,114,276,1
+1092,electrical equipment,33,43,2
+1093,electrically,35,63,1
+1094,electricity,33,62,1
+1095,electrode,23,25,1
+1096,electrolysis,15,15,1
+1097,electromagnetic,62,121,1
+1098,electromechanical,63,100,1
+1099,electromechanical equipment,31,31,2
+1100,electronic,284,425,1
+1101,electronic device,47,56,2
+1102,electronic equipment,187,219,2
+1103,element,237,854,1
+1104,element simulation,25,74,2
+1105,elevation,26,49,1
+1106,elevator,43,46,1
+1107,eliminated,9,172,1
+1108,embedded,44,183,1
+1109,embedding,24,113,1
+1110,emergency,153,383,1
+1111,emergency response,26,71,2
+1112,emission,121,218,1
+1113,employing,31,100,1
+1114,enable,46,225,1
+1115,enabling,56,278,1
+1116,encrypted,36,44,1
+1117,encryption,32,73,1
+1118,end-to-end,25,44,1
+1119,energy,592,1381,1
+1120,energy conservation,26,51,2
+1121,energy consumption,200,505,2
+1122,energy consumption data,26,46,3
+1123,energy consumption optimization,31,45,3
+1124,energy data,20,22,2
+1125,energy efficiency,86,161,2
+1126,energy efficiency optimization,40,43,3
+1127,energy equipment,23,25,2
+1128,energy internet,13,13,2
+1129,energy management,68,97,2
+1130,energy power,26,35,2
+1131,energy storage,130,165,2
+1132,energy storage power,25,28,3
+1133,energy-saving,51,92,1
+1134,engine,284,790,1
+1135,engineering,286,772,1
+1136,engineering construction,43,65,2
+1137,engineering digital,28,37,2
+1138,engineering operation,28,32,2
+1139,enhanced,45,428,1
+1140,enhancement,59,146,1
+1141,ensure,26,202,1
+1142,ensured,34,717,1
+1143,ensuring,23,93,1
+1144,enter,28,77,1
+1145,entering,31,71,1
+1146,enterprise,91,155,1
+1147,enterprises,33,70,1
+1148,entity data,48,74,2
+1149,entity equipment,35,57,2
+1150,entity layer,46,68,2
+1151,entity object,38,44,2
+1152,entropy,31,96,1
+1153,envelope,35,55,1
+1154,environment,302,2774,1
+1155,environment based,35,68,2
+1156,environment change,39,57,2
+1157,environment data,109,324,2
+1158,environment digital,31,36,2
+1159,environment information,54,131,2
+1160,environment monitoring,40,77,2
+1161,environment parameter,40,106,2
+1162,environment simulation,35,42,2
+1163,environment state,31,58,2
+1164,environmental,119,485,1
+1165,environmental data,30,63,2
+1166,environmental parameter,30,104,2
+1167,equal,27,97,1
+1168,equation,94,241,1
+1169,equipment based,319,503,2
+1170,equipment control,39,84,2
+1171,equipment data,71,145,2
+1172,equipment digital,92,168,2
+1173,equipment digital twin,63,88,3
+1174,equipment digital twinning,33,64,3
+1175,equipment fault,90,197,2
+1176,equipment fault prediction,30,39,3
+1177,equipment health,51,105,2
+1178,equipment information,44,94,2
+1179,equipment maintenance,34,66,2
+1180,equipment management,55,97,2
+1181,equipment monitoring,37,69,2
+1182,equipment operation,119,406,2
+1183,equipment operation data,33,76,3
+1184,equipment operation parameter,28,54,3
+1185,equipment operation state,42,112,3
+1186,equipment parameter,29,77,2
+1187,equipment state,88,359,2
+1188,equipment state monitoring,33,48,3
+1189,equivalent,60,149,1
+1190,error,197,1036,1
+1191,error compensation,34,53,2
+1192,error correction,29,45,2
+1193,error prediction,17,22,2
+1194,establish,29,278,1
+1195,established,50,1098,1
+1196,established based,18,68,2
+1197,establishing,95,1877,1
+1198,establishment,68,149,1
+1199,establishment method,38,39,2
+1200,estate,12,13,1
+1201,estimated,54,126,1
+1202,estimating,34,66,1
+1203,estimation,90,247,1
+1204,estimation method,28,29,2
+1205,evacuation,44,51,1
+1206,evaluate,27,159,1
+1207,evaluated,24,315,1
+1208,evaluating,66,397,1
+1209,evaluation,381,1704,1
+1210,evaluation index,46,120,2
+1211,evaluation method,210,251,2
+1212,evaluation method based,74,95,3
+1213,evaluation module,51,151,2
+1214,evaluation result,62,253,2
+1215,evaluation value,27,42,2
+1216,event,255,625,1
+1217,evidence,43,96,1
+1218,evolution,198,793,1
+1219,examination,27,27,1
+1220,excavation,31,41,1
+1221,excavator,12,12,1
+1222,exceed,27,321,1
+1223,exception,36,56,1
+1224,exchange,45,121,1
+1225,excitation,42,84,1
+1226,executable,34,70,1
+1227,execute,25,499,1
+1228,executed,41,439,1
+1229,executing,74,798,1
+1230,execution,145,1031,1
+1231,execution mechanism,22,71,2
+1232,execution module,36,122,2
+1233,exhibition,28,29,1
+1234,exhibition hall,18,18,2
+1235,exist,34,213,1
+1236,existing,50,766,1
+1237,existing digital,19,75,2
+1238,expanded,31,71,1
+1239,expansion,48,173,1
+1240,expected,58,167,1
+1241,experience,64,440,1
+1242,experiment,71,190,1
+1243,experimental,41,98,1
+1244,expert,38,84,1
+1245,exploration,37,66,1
+1246,expression,38,151,1
+1247,extended,28,50,1
+1248,extension,28,46,1
+1249,extent,24,119,1
+1250,external,85,406,1
+1251,external environment,36,58,2
+1252,extract,18,177,1
+1253,extracted,31,455,1
+1254,extracting,36,874,1
+1255,extraction,66,531,1
+1256,extraction module,29,57,2
+1257,extreme,26,105,1
+1258,extrusion,17,20,1
+1259,fabricated,22,23,1
+1260,face,79,138,1
+1261,facilitated,15,178,1
+1262,facility,211,358,1
+1263,fact,14,217,1
+1264,factor,122,644,1
+1265,factory,266,355,1
+1266,factory digital,23,25,2
+1267,factory management,24,27,2
+1268,factory production,30,31,2
+1269,failure,86,284,1
+1270,false,8,94,1
+1271,fan,69,126,1
+1272,farm,43,44,1
+1273,farmland,26,26,1
+1274,fast,33,55,1
+1275,fatigue,86,145,1
+1276,fatigue damage,26,37,2
+1277,fatigue life,32,43,2
+1278,fault,691,1800,1
+1279,fault data,50,101,2
+1280,fault detection,65,112,2
+1281,fault detection method,26,26,3
+1282,fault diagnosis,270,482,2
+1283,fault diagnosis method,158,167,3
+1284,fault early,63,142,2
+1285,fault early warning,60,142,3
+1286,fault feature,41,66,2
+1287,fault identification,25,42,2
+1288,fault information,27,46,2
+1289,fault monitoring,34,51,2
+1290,fault positioning,32,64,2
+1291,fault prediction,154,299,2
+1292,fault prediction method,67,69,3
+1293,fault simulation,31,50,2
+1294,fault type,43,104,2
+1295,feasibility,25,95,1
+1296,feasible,34,72,1
+1297,feature,272,1758,1
+1298,feature data,57,116,2
+1299,feature extraction,25,331,2
+1300,feature fusion,23,71,2
+1301,feature information,45,68,2
+1302,feature point,30,48,2
+1303,feature set,46,78,2
+1304,feature vector,78,216,2
+1305,fed,18,221,1
+1306,federal,27,47,1
+1307,federated,55,86,1
+1308,federated learning,42,70,2
+1309,feed,24,134,1
+1310,feedback,113,995,1
+1311,feedback control,33,65,2
+1312,feedback data,32,102,2
+1313,feedback module,29,90,2
+1314,feeding,43,278,1
+1315,fermentation,20,21,1
+1316,fiber,56,98,1
+1317,fidelity,34,110,1
+1318,field coupling,39,153,2
+1319,field data,56,135,2
+1320,field digital,50,76,2
+1321,field digital twinning,31,40,3
+1322,field distribution,32,78,2
+1323,field simulation,30,80,2
+1324,file,145,287,1
+1325,filling,40,86,1
+1326,film,47,58,1
+1327,filter,48,77,1
+1328,filtering,40,277,1
+1329,filtering algorithm,23,59,2
+1330,final,58,306,1
+1331,finally,5,998,1
+1332,fine,36,226,1
+1333,fingerprint,41,63,1
+1334,finished,34,66,1
+1335,finite,108,385,1
+1336,finite element,111,359,2
+1337,finite element simulation,26,69,3
+1338,fire-fighting,44,45,1
+1339,firstly,6,542,1
+1340,fish,17,17,1
+1341,fitness,33,56,1
+1342,fitting,48,176,1
+1343,five-axis,18,19,1
+1344,five-dimensional,31,40,1
+1345,fixedly,100,163,1
+1346,fixedly installed,18,40,2
+1347,fixing,45,78,1
+1348,flexibility,24,164,1
+1349,flexible,84,193,1
+1350,flight,96,171,1
+1351,floating,36,48,1
+1352,flood,81,103,1
+1353,flood control,37,45,2
+1354,floor,31,54,1
+1355,flow,276,1124,1
+1356,flow data,34,75,2
+1357,flow field,47,87,2
+1358,flow velocity,34,62,2
+1359,fluctuation,64,320,1
+1360,fluid,68,168,1
+1361,flux,25,40,1
+1362,follow-up,35,51,1
+1363,food,31,35,1
+1364,force,102,253,1
+1365,forecast,35,60,1
+1366,forecasting,38,52,1
+1367,forest,48,75,1
+1368,forging,26,27,1
+1369,form,48,1012,1
+1370,format,71,202,1
+1371,formation,31,40,1
+1372,formed,40,678,1
+1373,forming,108,492,1
+1374,forming process,34,40,2
+1375,formula,34,100,1
+1376,formulated,15,77,1
+1377,forward,29,143,1
+1378,foundation,56,137,1
+1379,foundation pit,25,28,2
+1380,four-dimensional,40,59,1
+1381,fracture,28,40,1
+1382,fracturing,13,13,1
+1383,fragment,40,58,1
+1384,frame,160,318,1
+1385,framework,91,402,1
+1386,frequency,122,467,1
+1387,frequency domain,19,50,2
+1388,friction,45,64,1
+1389,front-end,43,69,1
+1390,fruit,14,14,1
+1391,fuel,74,97,1
+1392,fuel cell,34,34,2
+1393,full-life-cycle,74,254,1
+1394,full-life-cycle management,37,63,2
+1395,full-link,33,62,1
+1396,full-period,33,41,1
+1397,full-process,67,163,1
+1398,fully,26,200,1
+1399,fully mechanized,22,22,2
+1400,fully mechanized coal,20,20,3
+1401,function,192,1407,1
+1402,function module,33,47,2
+1403,functional,68,163,1
+1404,furnace,71,82,1
+1405,fused,50,583,1
+1406,fusing,80,684,1
+1407,fusing digital,54,68,2
+1408,fusing digital twinning,52,60,3
+1409,fusion,236,1716,1
+1410,fusion data,35,60,2
+1411,fusion feature,33,52,2
+1412,fusion method,52,65,2
+1413,fusion module,32,116,2
+1414,fusion processing,20,84,2
+1415,future,102,467,1
+1416,future time,28,71,2
+1417,fuzzy,33,92,1
+1418,gallery,21,24,1
+1419,game,37,55,1
+1420,gap,29,74,1
+1421,garbage,11,11,1
+1422,garden,12,12,1
+1423,gas,197,304,1
+1424,gas pipeline,28,30,2
+1425,gas turbine,29,29,2
+1426,gate,45,75,1
+1427,gateway,59,131,1
+1428,gating,26,59,1
+1429,gaussian,36,63,1
+1430,gear,60,77,1
+1431,gearbox,18,18,1
+1432,general,47,106,1
+1433,generalization,22,90,1
+1434,generate,90,1877,1
+1435,generated,63,1873,1
+1436,generated based,21,117,2
+1437,generating,143,3091,1
+1438,generating digital,58,70,2
+1439,generating digital twin,52,56,3
+1440,generating unit,22,28,2
+1441,generation,306,1045,1
+1442,generation method,130,139,2
+1443,generation module,49,202,2
+1444,generation unit,33,54,2
+1445,generative,55,115,1
+1446,generative adversarial,27,59,2
+1447,generative adversarial network,32,58,3
+1448,generator,93,151,1
+1449,generator set,20,24,2
+1450,genetic,21,121,1
+1451,genetic algorithm,19,104,2
+1452,geographic,86,233,1
+1453,geographic information,48,126,2
+1454,geological,65,143,1
+1455,geometric,161,769,1
+1456,geometry,26,70,1
+1457,gis,71,129,1
+1458,gis equipment,12,12,2
+1459,given,27,164,1
+1460,giving,20,67,1
+1461,glass,26,32,1
+1462,global,151,543,1
+1463,governance,39,48,1
+1464,grabbing,25,28,1
+1465,grade,45,135,1
+1466,graded,18,88,1
+1467,gradient,48,239,1
+1468,grading,36,166,1
+1469,grain,24,27,1
+1470,granularity,28,53,1
+1471,graph,256,782,1
+1472,graph neural,24,100,2
+1473,graph neural network,24,97,3
+1474,graph structure,33,50,2
+1475,graphic,41,104,1
+1476,graphical,37,49,1
+1477,greater,19,102,1
+1478,greatly,28,554,1
+1479,greatly improved,15,290,2
+1480,greatly reduced,12,153,2
+1481,green,41,59,1
+1482,greenhouse,21,22,1
+1483,grid,367,766,1
+1484,grid data,20,45,2
+1485,grid digital,48,60,2
+1486,grid digital twin,25,31,3
+1487,grid equipment,33,46,2
+1488,grid operation,30,59,2
+1489,grinding,38,43,1
+1490,groove,55,95,1
+1491,ground,92,191,1
+1492,grounding,11,13,1
+1493,group,224,526,1
+1494,grouping,29,43,1
+1495,grouting,14,14,1
+1496,growth,88,154,1
+1497,guarantee,35,204,1
+1498,guaranteed,20,539,1
+1499,guidance,48,213,1
+1500,guide,58,184,1
+1501,guided,26,107,1
+1502,guiding,36,108,1
+1503,hall,26,26,1
+1504,hand,47,63,1
+1505,handling,34,58,1
+1506,hardware,91,238,1
+1507,harmonic,23,29,1
+1508,hash,31,42,1
+1509,having,73,145,1
+1510,hazard,24,85,1
+1511,head,48,92,1
+1512,heading,11,12,1
+1513,heading machine,11,11,2
+1514,health,367,850,1
+1515,health assessment,36,71,2
+1516,health degree,42,74,2
+1517,health index,33,58,2
+1518,health management,92,157,2
+1519,health management method,31,31,3
+1520,health monitoring,53,129,2
+1521,health monitoring method,25,27,3
+1522,health state,124,305,2
+1523,health state evaluation,32,44,3
+1524,heat,221,417,1
+1525,heat dissipation,49,78,2
+1526,heat exchange,24,34,2
+1527,heat source,23,42,2
+1528,heat supply,37,41,2
+1529,heat transfer,29,55,2
+1530,heat treatment,18,18,2
+1531,heating,62,109,1
+1532,heating furnace,9,12,2
+1533,heavy,24,28,1
+1534,height,51,140,1
+1535,helped,24,69,1
+1536,heterogeneous,143,640,1
+1537,heterogeneous data,97,364,2
+1538,heterogeneous data fusion,31,40,3
+1539,hidden,47,201,1
+1540,hidden danger,33,69,2
+1541,hierarchical,92,345,1
+1542,hierarchy,33,78,1
+1543,high-dimensional,39,56,1
+1544,high-fidelity,52,382,1
+1545,high-fidelity digital,27,98,2
+1546,high-frequency,23,90,1
+1547,high-precision,64,579,1
+1548,high-precision digital,29,64,2
+1549,high-pressure,26,28,1
+1550,high-quality,28,92,1
+1551,high-risk,29,64,1
+1552,high-speed,54,82,1
+1553,high-temperature,32,43,1
+1554,high-voltage,28,31,1
+1555,higher,29,154,1
+1556,highly,26,84,1
+1557,highway,48,51,1
+1558,historical,135,1200,1
+1559,historical data,67,362,2
+1560,historical operation,38,140,2
+1561,historical operation data,32,94,3
+1562,history,39,76,1
+1563,hoisting,49,59,1
+1564,hole,46,92,1
+1565,holographic,47,69,1
+1566,home,36,41,1
+1567,horizontal,32,66,1
+1568,hospital,40,43,1
+1569,host,45,52,1
+1570,hot,44,90,1
+1571,house,28,30,1
+1572,hub,25,30,1
+1573,human,105,227,1
+1574,human-computer,32,54,1
+1575,humidity,45,150,1
+1576,hybrid,88,228,1
+1577,hydraulic,207,326,1
+1578,hydraulic engineering,99,118,2
+1579,hydraulic engineering operation,23,25,3
+1580,hydraulic support,21,25,2
+1581,hydrodynamic,36,49,1
+1582,hydrogen,40,42,1
+1583,hydrological,40,87,1
+1584,hydropower,34,36,1
+1585,hydropower station,18,20,2
+1586,hysteresis,24,55,1
+1587,ice,22,24,1
+1588,id,38,57,1
+1589,ideal,39,61,1
+1590,identification,211,837,1
+1591,identification method,79,86,2
+1592,identification method based,34,35,3
+1593,identification module,30,75,2
+1594,identification result,23,58,2
+1595,identified,55,406,1
+1596,identifier,95,227,1
+1597,identify,43,250,1
+1598,identifying,58,557,1
+1599,identity,31,73,1
+1600,idle,25,37,1
+1601,illumination,41,64,1
+1602,image,423,1264,1
+1603,image acquisition,29,52,2
+1604,image data,104,239,2
+1605,image information,42,59,2
+1606,image processing,31,66,2
+1607,imaging,61,93,1
+1608,immersive,33,76,1
+1609,impact,54,93,1
+1610,impedance,31,45,1
+1611,implement,57,105,1
+1612,implementation,132,297,1
+1613,implementation method,70,76,2
+1614,implemented,55,143,1
+1615,implementing,60,191,1
+1616,implicit,31,55,1
+1617,importance,43,73,1
+1618,important,25,123,1
+1619,imported,26,86,1
+1620,importing,30,183,1
+1621,improve,57,591,1
+1622,improvement,35,197,1
+1623,improving,58,471,1
+1624,in-situ,22,24,1
+1625,inaccurate,19,92,1
+1626,increase,24,67,1
+1627,increased,18,173,1
+1628,increment,32,80,1
+1629,incremental,24,111,1
+1630,independent,34,151,1
+1631,index,201,1196,1
+1632,indicating,49,86,1
+1633,indicator,37,51,1
+1634,individual,71,136,1
+1635,indoor,66,91,1
+1636,industrial,444,1005,1
+1637,industrial automation,28,73,2
+1638,industrial control,37,60,2
+1639,industrial data,23,34,2
+1640,industrial digital,62,91,2
+1641,industrial digital twin,37,41,3
+1642,industrial digital twinning,44,59,3
+1643,industrial equipment,62,110,2
+1644,industrial internet,62,117,2
+1645,industrial park,22,25,2
+1646,industrial production,44,80,2
+1647,industrial production line,21,26,3
+1648,industrial robot,60,79,2
+1649,industry,74,172,1
+1650,inertia,26,44,1
+1651,inertial,29,37,1
+1652,inference,43,95,1
+1653,influence,124,702,1
+1654,influence factor,33,77,2
+1655,influenced,27,71,1
+1656,information acquisition,57,92,2
+1657,information acquisition module,30,39,3
+1658,information based,36,89,2
+1659,information collection,46,52,2
+1660,information corresponding,34,110,2
+1661,information data,69,137,2
+1662,information display,27,33,2
+1663,information fusion,30,45,2
+1664,information interaction,41,105,2
+1665,information management,36,44,2
+1666,information modeling,45,57,2
+1667,information neural,24,66,2
+1668,information neural network,28,64,3
+1669,information processing,41,70,2
+1670,information transmission,41,54,2
+1671,informatization,37,105,1
+1672,infrared,46,91,1
+1673,infrastructure,104,163,1
+1674,initial,190,898,1
+1675,initial digital,65,108,2
+1676,initial digital twinborn,37,74,3
+1677,initialization,28,68,1
+1678,initializing,21,78,1
+1679,injecting,16,72,1
+1680,injection,61,140,1
+1681,injection molding,22,22,2
+1682,inlet,36,71,1
+1683,input,154,1225,1
+1684,input data,42,97,2
+1685,input parameter,32,57,2
+1686,inputting,34,1052,1
+1687,inspection,217,357,1
+1688,inspection method,55,58,2
+1689,inspection robot,22,27,2
+1690,instability,31,52,1
+1691,installation,89,188,1
+1692,installed,83,285,1
+1693,instance,75,108,1
+1694,instantaneous,23,60,1
+1695,instruction,176,1579,1
+1696,instruction set,38,73,2
+1697,instrument,53,92,1
+1698,insufficient,14,345,1
+1699,insulation,31,55,1
+1700,integral,24,58,1
+1701,integrate,19,177,1
+1702,integrated,203,776,1
+1703,integrated digital,35,42,2
+1704,integrating,52,425,1
+1705,integration,119,441,1
+1706,integrity,30,125,1
+1707,intelligence,145,588,1
+1708,intelligent agent,42,75,2
+1709,intelligent building,42,50,2
+1710,intelligent construction,47,80,2
+1711,intelligent control,102,274,2
+1712,intelligent control method,40,40,3
+1713,intelligent decision,30,162,2
+1714,intelligent decision-making,52,86,2
+1715,intelligent diagnosis,38,57,2
+1716,intelligent digital,32,34,2
+1717,intelligent early,32,64,2
+1718,intelligent early warning,29,64,3
+1719,intelligent equipment,32,42,2
+1720,intelligent factory,43,47,2
+1721,intelligent fault,26,35,2
+1722,intelligent inspection,31,36,2
+1723,intelligent level,6,215,2
+1724,intelligent logistic,27,30,2
+1725,intelligent management,109,281,2
+1726,intelligent management method,24,24,3
+1727,intelligent manufacturing,81,328,2
+1728,intelligent monitoring,110,188,2
+1729,intelligent monitoring method,39,40,3
+1730,intelligent operation,127,289,2
+1731,intelligent optimization,46,104,2
+1732,intelligent power,36,58,2
+1733,intelligent prediction,35,58,2
+1734,intelligent production,48,69,2
+1735,intelligent production line,27,27,3
+1736,intelligent regulation,38,55,2
+1737,intelligent scheduling,52,103,2
+1738,intelligent sensing,36,48,2
+1739,intelligent simulation,32,33,2
+1740,intelligent traffic,35,58,2
+1741,intelligent water,43,59,2
+1742,intelligent water affair,23,25,3
+1743,intelligently,18,136,1
+1744,intensity,43,188,1
+1745,intention,43,77,1
+1746,interacting,37,58,1
+1747,interaction,284,1692,1
+1748,interaction control,31,41,2
+1749,interaction interface,24,74,2
+1750,interaction layer,38,79,2
+1751,interaction method,92,97,2
+1752,interaction module,58,165,2
+1753,interactive,107,321,1
+1754,interconnection,35,58,1
+1755,interface,214,920,1
+1756,interface module,47,58,2
+1757,interfaces,41,74,1
+1758,interference,55,250,1
+1759,interior,37,79,1
+1760,intermediate,37,60,1
+1761,internal,111,396,1
+1762,internet,288,657,1
+1763,interpolation,30,122,1
+1764,interpretability,21,75,1
+1765,interruption,31,58,1
+1766,intersection,46,75,1
+1767,interval,90,316,1
+1768,intervention,72,245,1
+1769,introduced,13,309,1
+1770,introducing,11,208,1
+1771,intuitively,27,74,1
+1772,inventory,45,63,1
+1773,inverse,26,52,1
+1774,inversion,44,162,1
+1775,inverter,23,27,1
+1776,ion,28,38,1
+1777,iot,80,107,1
+1778,iron,31,41,1
+1779,irrigation,42,44,1
+1780,irrigation area,18,19,2
+1781,island,18,91,1
+1782,isolation,40,90,1
+1783,issued,12,172,1
+1784,issues,15,86,1
+1785,issuing,24,316,1
+1786,item,61,151,1
+1787,iteration,40,309,1
+1788,iterative,26,312,1
+1789,iterative optimization,16,143,2
+1790,iteratively,19,130,1
+1791,jacket,11,11,1
+1792,jacking,11,13,1
+1793,job,30,36,1
+1794,joint,153,444,1
+1795,jointly,12,72,1
+1796,judge,13,129,1
+1797,judged,19,365,1
+1798,judging,45,534,1
+1799,judgment,106,612,1
+1800,judgment module,28,79,2
+1801,judgment result,37,78,2
+1802,kalman,21,134,1
+1803,kalman filtering,15,111,2
+1804,kept,14,119,1
+1805,key,150,943,1
+1806,key component,30,45,2
+1807,key feature,31,44,2
+1808,key node,29,51,2
+1809,key parameter,37,83,2
+1810,key point,30,65,2
+1811,kiln,14,14,1
+1812,kinematic,34,109,1
+1813,kinetic,37,60,1
+1814,know,37,83,1
+1815,knowledge,197,524,1
+1816,knowledge base,38,118,2
+1817,knowledge graph,102,227,2
+1818,known,35,91,1
+1819,label,73,203,1
+1820,labeling,26,62,1
+1821,labor,38,101,1
+1822,laboratory,36,40,1
+1823,lack,14,230,1
+1824,lacked,25,66,1
+1825,lag,12,224,1
+1826,lake,19,20,1
+1827,lamp,47,63,1
+1828,land,39,45,1
+1829,landing,28,42,1
+1830,lane,33,39,1
+1831,language,76,148,1
+1832,large-scale,52,211,1
+1833,large-span,17,18,1
+1834,laser,108,267,1
+1835,laser cutting,11,12,2
+1836,laser radar,29,70,2
+1837,law,30,102,1
+1838,layer,645,1159,1
+1839,layered,20,100,1
+1840,laying,26,35,1
+1841,layout,97,262,1
+1842,layout optimization,25,30,2
+1843,lead,26,38,1
+1844,leaf,19,22,1
+1845,leakage,77,129,1
+1846,learning,308,1560,1
+1847,learning algorithm,17,252,2
+1848,learning method,34,73,2
+1849,length,42,178,1
+1850,lens,23,26,1
+1851,level,131,1258,1
+1852,library,152,537,1
+1853,life,338,982,1
+1854,life cycle,218,482,2
+1855,life cycle management,78,105,3
+1856,life prediction,104,210,2
+1857,life prediction method,50,61,3
+1858,lifting,49,82,1
+1859,light,69,163,1
+1860,lighting,21,27,1
+1861,lightweight,100,222,1
+1862,like,43,937,1
+1863,limit,30,122,1
+1864,limitation,6,181,1
+1865,limited,31,191,1
+1866,limiting,41,77,1
+1867,line,545,1120,1
+1868,line based,41,76,2
+1869,line digital,53,81,2
+1870,line digital twinning,33,48,3
+1871,line equipment,21,37,2
+1872,line operation,30,45,2
+1873,linear,35,124,1
+1874,link,122,420,1
+1875,linkage,138,427,1
+1876,linkage control,29,38,2
+1877,linked,40,79,1
+1878,liquid,70,115,1
+1879,list,68,147,1
+1880,lithium,53,62,1
+1881,lithium battery,44,45,2
+1882,live,35,46,1
+1883,live-action,46,81,1
+1884,live-action three-dimensional,25,28,2
+1885,load,216,825,1
+1886,load data,24,56,2
+1887,load prediction,34,42,2
+1888,loaded,27,65,1
+1889,loading,84,287,1
+1890,local,154,645,1
+1891,located,37,197,1
+1892,location,122,246,1
+1893,location information,29,36,2
+1894,lock,25,33,1
+1895,locking,30,67,1
+1896,log,39,92,1
+1897,logic,123,475,1
+1898,logistic,175,259,1
+1899,long,32,164,1
+1900,long-term,29,196,1
+1901,loop,43,369,1
+1902,loss,96,460,1
+1903,loss function,30,95,2
+1904,lot,23,24,1
+1905,low-altitude,38,39,1
+1906,low-carbon,31,42,1
+1907,low-code,25,27,1
+1908,low-delay,23,59,1
+1909,low-voltage,25,29,1
+1910,lstm,34,120,1
+1911,machine based,33,37,2
+1912,machine learning,118,352,2
+1913,machine learning algorithm,26,75,3
+1914,machine room,58,66,2
+1915,machine tool,149,189,2
+1916,machine tool digital,27,31,3
+1917,machine vision,36,43,2
+1918,machinery,40,63,1
+1919,machining,190,303,1
+1920,machining precision,20,49,2
+1921,machining process,68,126,2
+1922,macroscopic,34,78,1
+1923,magnet,24,26,1
+1924,magnet synchronous,17,17,2
+1925,magnet synchronous motor,16,16,3
+1926,magnetic,50,74,1
+1927,mainly,28,150,1
+1928,maintain,29,86,1
+1929,maintained,25,100,1
+1930,maintaining,34,101,1
+1931,maintenance,544,1830,1
+1932,maintenance cost,14,189,2
+1933,maintenance data,29,61,2
+1934,maintenance decision,39,121,2
+1935,maintenance efficiency,12,149,2
+1936,maintenance management,96,161,2
+1937,maintenance management method,23,26,3
+1938,maintenance method,143,148,2
+1939,maintenance method based,33,37,3
+1940,maintenance monitoring,31,34,2
+1941,maintenance personnel,27,98,2
+1942,maintenance scheme,32,62,2
+1943,maintenance strategy,33,119,2
+1944,make,39,140,1
+1945,making,51,407,1
+1946,man-machine,72,209,1
+1947,man-machine interaction,50,144,2
+1948,manage,64,136,1
+1949,managed,39,136,1
+1950,management data,32,44,2
+1951,management efficiency,17,166,2
+1952,management level,16,89,2
+1953,management method,494,569,2
+1954,management method based,125,147,3
+1955,management module,107,284,2
+1956,management platform,112,152,2
+1957,management platform based,33,34,3
+1958,management unit,39,52,2
+1959,manager,51,155,1
+1960,managing,128,247,1
+1961,manpower,35,63,1
+1962,manual,34,335,1
+1963,manufacturing,375,846,1
+1964,manufacturing digital,24,26,2
+1965,manufacturing equipment,47,58,2
+1966,manufacturing process,81,141,2
+1967,manufacturing production,33,34,2
+1968,manufacturing production line,26,27,3
+1969,manufacturing workshop,29,37,2
+1970,map,202,588,1
+1971,mapped,17,341,1
+1972,mapping,124,2440,1
+1973,mapping data,26,44,2
+1974,mapping method,56,65,2
+1975,mapping module,24,132,2
+1976,mapping relation,41,219,2
+1977,margin,26,51,1
+1978,marine,74,91,1
+1979,mark,41,108,1
+1980,marked,28,90,1
+1981,market,38,47,1
+1982,marking,36,194,1
+1983,markov,29,60,1
+1984,mask,27,41,1
+1985,mass,48,136,1
+1986,master,36,96,1
+1987,match,34,73,1
+1988,matched,38,450,1
+1989,matching,120,738,1
+1990,matching degree,27,69,2
+1991,mathematical,58,128,1
+1992,matrix,203,554,1
+1993,matter,25,33,1
+1994,maturity,17,18,1
+1995,maximum,35,202,1
+1996,mean,68,526,1
+1997,measure,36,226,1
+1998,measured,75,392,1
+1999,measured data,20,103,2
+2000,measurement,232,734,1
+2001,measurement data,68,148,2
+2002,measurement point,24,44,2
+2003,measuring,81,217,1
+2004,measuring point,42,81,2
+2005,mechanical,214,507,1
+2006,mechanical arm,93,121,2
+2007,mechanical equipment,27,34,2
+2008,mechanical property,25,36,2
+2009,mechanism based,28,59,2
+2010,mechanized,22,22,1
+2011,mechanized coal,20,20,2
+2012,mechanized coal mining,20,20,3
+2013,media,39,43,1
+2014,medical,112,195,1
+2015,medical equipment,18,18,2
+2016,medicine,36,39,1
+2017,medium,666,1236,1
+2018,meet,49,368,1
+2019,meeting,16,156,1
+2020,member,45,56,1
+2021,memory,99,297,1
+2022,memory network,23,61,2
+2023,merging,26,45,1
+2024,mesh,38,64,1
+2025,message,62,114,1
+2026,met,19,376,1
+2027,metadata,50,66,1
+2028,metal,51,67,1
+2029,metaverse,34,34,1
+2030,meteorological,53,144,1
+2031,meteorological data,26,60,2
+2032,meter,34,50,1
+2033,metering,37,41,1
+2034,method fusing,42,51,2
+2035,method specifically,20,101,2
+2036,metric,40,44,1
+2037,micro,28,38,1
+2038,micro-grid,20,23,1
+2039,microscopic,31,71,1
+2040,middle,34,93,1
+2041,migration,79,183,1
+2042,milling,40,50,1
+2043,minimization,22,61,1
+2044,minimum,28,172,1
+2045,mining,115,248,1
+2046,mining equipment,25,29,2
+2047,mining face,20,23,2
+2048,mirror,59,136,1
+2049,mirror image,58,124,2
+2050,missing,25,151,1
+2051,mixed,69,157,1
+2052,mixing,29,36,1
+2053,mobile,146,271,1
+2054,mobile scanning,25,25,2
+2055,mobile terminal,44,68,2
+2056,mobility,20,25,1
+2057,modal,50,79,1
+2058,mode,106,1449,1
+2059,modeled,38,79,1
+2060,modeling data,39,47,2
+2061,modeling method,383,474,2
+2062,modeling method based,84,98,3
+2063,modeling module,72,266,2
+2064,modeling software,29,64,2
+2065,modeling unit,45,63,2
+2066,modification,40,67,1
+2067,modular,53,95,1
+2068,module acquire,13,64,2
+2069,module construct,8,115,2
+2070,module generate,16,102,2
+2071,module perform,18,102,2
+2072,mold,45,69,1
+2073,molding,37,37,1
+2074,molten,30,31,1
+2075,moment,131,375,1
+2076,monitor,36,280,1
+2077,monitored,60,662,1
+2078,monitoring area,21,27,2
+2079,monitoring data,197,631,2
+2080,monitoring device,59,72,2
+2081,monitoring device based,26,27,3
+2082,monitoring equipment,48,83,2
+2083,monitoring information,31,54,2
+2084,monitoring management,34,37,2
+2085,monitoring method,544,664,2
+2086,monitoring method based,182,215,3
+2087,monitoring module,96,264,2
+2088,monitoring platform,46,58,2
+2089,monitoring point,45,77,2
+2090,monitoring result,27,79,2
+2091,monitoring unit,41,51,2
+2092,morphology,30,48,1
+2093,motion,220,533,1
+2094,motion control,34,54,2
+2095,motion data,30,41,2
+2096,motion state,34,84,2
+2097,motor,140,241,1
+2098,mountain,23,26,1
+2099,mounting,67,105,1
+2100,mounting plate,20,23,2
+2101,movable,48,72,1
+2102,movement,68,234,1
+2103,moving,81,208,1
+2104,multi-agent,69,148,1
+2105,multi-dimensional,167,787,1
+2106,multi-dimensional data,45,133,2
+2107,multi-energy,28,31,1
+2108,multi-field,38,66,1
+2109,multi-field coupling,26,36,2
+2110,multi-layer,33,73,1
+2111,multi-level,55,187,1
+2112,multi-modal,177,402,1
+2113,multi-modal data,78,179,2
+2114,multi-mode,77,185,1
+2115,multi-objective,51,232,1
+2116,multi-objective optimization,39,197,2
+2117,multi-parameter,38,57,1
+2118,multi-physic,63,228,1
+2119,multi-physic field,58,212,2
+2120,multi-physic field coupling,32,123,3
+2121,multi-physical,28,131,1
+2122,multi-physical field,24,112,2
+2123,multi-scale,69,220,1
+2124,multi-scene,33,82,1
+2125,multi-sensor,39,60,1
+2126,multi-source,164,1464,1
+2127,multi-source data,136,562,2
+2128,multi-source data acquisition,30,55,3
+2129,multi-source data fusion,42,135,3
+2130,multi-source heterogeneous,95,400,2
+2131,multi-source heterogeneous data,87,302,3
+2132,multi-source monitoring,26,50,2
+2133,multi-source monitoring data,24,44,3
+2134,multi-source sensing,29,110,2
+2135,multi-source sensing data,30,57,3
+2136,multi-source sensor,26,80,2
+2137,multi-target,50,224,1
+2138,multi-view,33,59,1
+2139,multi-working-condition,31,51,1
+2140,multiple,95,813,1
+2141,multistage,33,86,1
+2142,mutual,33,127,1
+2143,natural,62,138,1
+2144,natural gas,26,26,2
+2145,natural language,31,43,2
+2146,navigation,113,171,1
+2147,need,40,332,1
+2148,needed,32,120,1
+2149,needing,32,132,1
+2150,negative,26,54,1
+2151,net,34,53,1
+2152,network based,46,133,2
+2153,network connection,37,43,2
+2154,network data,38,60,2
+2155,network digital,97,138,2
+2156,network digital twin,71,82,3
+2157,network digital twinning,27,43,3
+2158,network element,29,30,2
+2159,network equipment,25,35,2
+2160,network fault,34,43,2
+2161,network layer,31,42,2
+2162,network management,36,40,2
+2163,network node,33,48,2
+2164,network operation,30,56,2
+2165,network optimization,19,26,2
+2166,network security,24,27,2
+2167,network simulation,24,26,2
+2168,network topology,32,65,2
+2169,networking,38,52,1
+2170,neural,171,732,1
+2171,neural network,175,679,2
+2172,node,337,1145,1
+2173,noise,61,243,1
+2174,nonlinear,26,160,1
+2175,normal,39,293,1
+2176,normalization,17,84,1
+2177,normalized,31,62,1
+2178,nozzle,16,22,1
+2179,nuclear,48,53,1
+2180,nuclear power,32,37,2
+2181,nuclear power plant,21,21,3
+2182,number,123,515,1
+2183,numerical,164,387,1
+2184,numerical control,110,153,2
+2185,numerical control machine,69,94,3
+2186,numerical control machining,22,27,3
+2187,numerical simulation,35,91,2
+2188,nursing,13,13,1
+2189,oblique,23,35,1
+2190,observation,106,270,1
+2191,observation data,31,64,2
+2192,observed,26,64,1
+2193,obstacle,48,114,1
+2194,obstacle avoidance,33,50,2
+2195,obviously,12,93,1
+2196,occupation,30,62,1
+2197,occur,37,244,1
+2198,occurrence,53,163,1
+2199,occurring,25,63,1
+2200,ocean,42,56,1
+2201,off-line,26,57,1
+2202,office,19,20,1
+2203,offline,29,120,1
+2204,offset,40,142,1
+2205,offshore,48,54,1
+2206,offshore wind,23,23,2
+2207,oil,126,178,1
+2208,oil cylinder,13,14,2
+2209,oil field,18,18,2
+2210,on-line,45,113,1
+2211,on-site,28,108,1
+2212,one-to-one,17,93,1
+2213,online,201,695,1
+2214,online monitoring,49,86,2
+2215,ontology,49,66,1
+2216,opc,28,45,1
+2217,opc ua,30,35,2
+2218,open,40,75,1
+2219,opening,44,120,1
+2220,operate,43,227,1
+2221,operated,26,113,1
+2222,operating,172,396,1
+2223,operation condition,43,260,2
+2224,operation control,32,53,2
+2225,operation data,213,1081,2
+2226,operation efficiency,25,257,2
+2227,operation environment,36,94,2
+2228,operation information,42,74,2
+2229,operation instruction,42,81,2
+2230,operation management,51,113,2
+2231,operation method,86,95,2
+2232,operation mode,32,55,2
+2233,operation module,39,49,2
+2234,operation monitoring,60,93,2
+2235,operation optimization,49,64,2
+2236,operation optimization method,27,28,3
+2237,operation parameter,106,339,2
+2238,operation platform,25,28,2
+2239,operation process,32,300,2
+2240,operation result,32,54,2
+2241,operation risk,28,45,2
+2242,operation safety,25,112,2
+2243,operation scene,38,68,2
+2244,operation simulation,48,82,2
+2245,operation state,193,991,2
+2246,operation state data,53,132,3
+2247,operation state monitoring,35,46,3
+2248,operation time,31,56,2
+2249,operational,69,88,1
+2250,operator,71,252,1
+2251,optical,91,154,1
+2252,optical cable,16,16,2
+2253,optical fiber,33,51,2
+2254,optimal,143,1378,1
+2255,optimal control,39,109,2
+2256,optimal scheduling,27,80,2
+2257,optimal scheme,37,49,2
+2258,optimal solution,35,74,2
+2259,optimiz,24,96,1
+2260,optimization,372,3362,1
+2261,optimization algorithm,39,353,2
+2262,optimization control,80,165,2
+2263,optimization control method,44,44,3
+2264,optimization decision,24,80,2
+2265,optimization design,30,42,2
+2266,optimization management,35,41,2
+2267,optimization method,519,649,2
+2268,optimization method based,198,227,3
+2269,optimization module,49,246,2
+2270,optimization scheduling,41,67,2
+2271,optimization scheme,35,84,2
+2272,optimization strategy,31,112,2
+2273,optimization target,22,92,2
+2274,optimize,15,196,1
+2275,optimized,82,1096,1
+2276,optimizing,78,679,1
+2277,orbit,20,22,1
+2278,order,110,470,1
+2279,order reduction,34,56,2
+2280,ore,32,34,1
+2281,organ,19,20,1
+2282,organization,35,55,1
+2283,oriented,50,113,1
+2284,original,123,421,1
+2285,original data,59,137,2
+2286,oscillation,25,46,1
+2287,outdoor,30,34,1
+2288,outlet,41,85,1
+2289,output,127,1561,1
+2290,output data,34,57,2
+2291,output module,29,71,2
+2292,outputting,27,1074,1
+2293,outside,22,73,1
+2294,overall,47,456,1
+2295,overcome,12,234,1
+2296,overhead,27,67,1
+2297,overlapping,25,59,1
+2298,oxygen,32,42,1
+2299,pack,26,37,1
+2300,package,33,57,1
+2301,packaging,58,164,1
+2302,packet,54,142,1
+2303,page,37,58,1
+2304,pair,37,54,1
+2305,panel,53,85,1
+2306,panoramic,60,96,1
+2307,parallel,84,275,1
+2308,parameter adjustment,32,105,2
+2309,parameter based,26,96,2
+2310,parameter combination,37,83,2
+2311,parameter correction,30,53,2
+2312,parameter data,51,118,2
+2313,parameter identification,36,51,2
+2314,parameter information,42,55,2
+2315,parameter optimization,72,178,2
+2316,parameter optimization method,44,47,3
+2317,parameter set,66,131,2
+2318,parameter updating,37,60,2
+2319,parameterized,25,82,1
+2320,park,173,193,1
+2321,park management,30,36,2
+2322,parking,41,48,1
+2323,parking space,16,17,2
+2324,partial,34,91,1
+2325,partial discharge,21,24,2
+2326,particle,77,207,1
+2327,particle swarm,26,110,2
+2328,particle swarm optimization,21,67,3
+2329,particular,12,1579,1
+2330,particularly,3,805,1
+2331,partition,48,92,1
+2332,party,28,35,1
+2333,pass,23,40,1
+2334,passenger,34,40,1
+2335,passing,30,103,1
+2336,passive,17,116,1
+2337,path,311,1104,1
+2338,path optimization,31,49,2
+2339,path planning,84,188,2
+2340,path planning method,40,41,3
+2341,patient,122,161,1
+2342,patrol,31,40,1
+2343,pattern,48,80,1
+2344,pavement,25,30,1
+2345,peak,30,84,1
+2346,pedestrian,22,32,1
+2347,people,39,101,1
+2348,perception,115,552,1
+2349,perception data,25,81,2
+2350,perform,73,984,1
+2351,performance,261,1644,1
+2352,performance data,36,45,2
+2353,performance degradation,39,81,2
+2354,performance evaluation,44,89,2
+2355,performance index,37,74,2
+2356,performance parameter,38,53,2
+2357,performance prediction,47,76,2
+2358,performed,57,563,1
+2359,performing,44,3487,1
+2360,performing data,14,214,2
+2361,performing digital,26,96,2
+2362,performing dynamic,19,86,2
+2363,performing fault,18,71,2
+2364,performing feature,14,82,2
+2365,performing real-time,8,144,2
+2366,performing simulation,12,190,2
+2367,performing three-dimensional,19,72,2
+2368,period,112,726,1
+2369,periodic,24,51,1
+2370,permanent,26,29,1
+2371,permanent magnet,22,23,2
+2372,permanent magnet synchronous,17,17,3
+2373,person,53,85,1
+2374,personal,40,60,1
+2375,personalized,81,190,1
+2376,personnel,148,500,1
+2377,perspective,30,52,1
+2378,petroleum,22,29,1
+2379,phase,80,164,1
+2380,photography,28,47,1
+2381,photovoltaic,131,151,1
+2382,photovoltaic power,71,90,2
+2383,photovoltaic power generation,33,39,3
+2384,photovoltaic power station,46,54,3
+2385,physical asset,40,45,2
+2386,physical attribute,24,69,2
+2387,physical characteristic,37,74,2
+2388,physical constraint,16,83,2
+2389,physical data,44,78,2
+2390,physical entity layer,45,60,3
+2391,physical environment,39,78,2
+2392,physical equipment,44,197,2
+2393,physical field,39,106,2
+2394,physical information,44,121,2
+2395,physical information neural,25,65,3
+2396,physical layer,76,128,2
+2397,physical mechanism,24,70,2
+2398,physical network,49,61,2
+2399,physical parameter,44,114,2
+2400,physical production,45,99,2
+2401,physical production line,45,80,3
+2402,physical quantity,31,51,2
+2403,physical simulation,41,56,2
+2404,physical space,99,273,2
+2405,physical state,32,81,2
+2406,physical workshop,45,68,2
+2407,physical world,43,100,2
+2408,physiological,57,108,1
+2409,picking,19,22,1
+2410,picture,77,184,1
+2411,piece,64,159,1
+2412,pieces,54,101,1
+2413,pier,11,13,1
+2414,pig,10,10,1
+2415,pile,54,70,1
+2416,pipe,217,294,1
+2417,pipe gallery,17,18,2
+2418,pipe network,102,133,2
+2419,pipeline,168,265,1
+2420,pit,33,43,1
+2421,pixel,53,87,1
+2422,place,39,64,1
+2423,placement,33,47,1
+2424,placing,32,42,1
+2425,plan,125,409,1
+2426,plane,46,129,1
+2427,planned,30,116,1
+2428,planning,253,616,1
+2429,planning method,100,105,2
+2430,planning method based,30,34,3
+2431,plant,274,350,1
+2432,plant digital,24,32,2
+2433,planting,28,32,1
+2434,plastic,22,32,1
+2435,plate,217,349,1
+2436,platform,583,1996,1
+2437,platform based,195,259,2
+2438,platform construction,26,28,2
+2439,platform layer,32,36,2
+2440,playback,25,37,1
+2441,plc,60,117,1
+2442,pneumatic,21,23,1
+2443,point,323,1681,1
+2444,point cloud,194,417,2
+2445,point cloud data,110,235,3
+2446,point location,39,84,2
+2447,point position,30,69,2
+2448,point set,26,42,2
+2449,pole,20,21,1
+2450,policy,36,48,1
+2451,polishing,24,24,1
+2452,pollutant,25,35,1
+2453,pollution,39,71,1
+2454,pool,51,94,1
+2455,poor,20,340,1
+2456,popularization,18,114,1
+2457,population,36,51,1
+2458,port,87,141,1
+2459,portal,15,15,1
+2460,pose,94,195,1
+2461,position,203,1561,1
+2462,position data,43,58,2
+2463,position information,67,175,2
+2464,positioned,14,163,1
+2465,positioning,226,799,1
+2466,positioning data,30,40,2
+2467,positioning method,73,79,2
+2468,positioning method based,28,30,3
+2469,positioning module,29,56,2
+2470,positive,21,38,1
+2471,possible,35,157,1
+2472,possibly,21,71,1
+2473,posture,47,126,1
+2474,potential,80,533,1
+2475,potential energy,26,37,2
+2476,potential fault,29,89,2
+2477,potential safety,24,73,2
+2478,potential safety hazard,32,63,3
+2479,pouring,20,22,1
+2480,powder,18,18,1
+2481,power,931,2117,1
+2482,power battery,24,27,2
+2483,power communication,17,17,2
+2484,power communication network,12,12,3
+2485,power consumption,42,72,2
+2486,power data,26,40,2
+2487,power digital,25,30,2
+2488,power distribution,194,246,2
+2489,power distribution network,120,140,3
+2490,power equipment,77,143,2
+2491,power generation,80,177,2
+2492,power grid,260,396,2
+2493,power grid data,21,38,3
+2494,power grid digital,49,57,3
+2495,power grid equipment,32,46,3
+2496,power grid operation,28,59,3
+2497,power network,21,24,2
+2498,power plant,151,175,2
+2499,power prediction,19,26,2
+2500,power station,96,128,2
+2501,power supply,96,181,2
+2502,power transformation,34,38,2
+2503,power transformation equipment,18,20,3
+2504,power transformer,17,17,2
+2505,power transmission,93,116,2
+2506,power transmission line,51,62,3
+2507,power utilization,17,25,2
+2508,powerful,26,92,1
+2509,practicability,19,107,1
+2510,practical,69,157,1
+2511,practical training,60,64,2
+2512,pre-constructed,23,127,1
+2513,pre-judgment,27,84,1
+2514,pre-trained,13,139,1
+2515,pre-training,26,48,1
+2516,precise,53,269,1
+2517,precision,77,1531,1
+2518,predefined,38,64,1
+2519,predetermined,43,77,1
+2520,predict,37,475,1
+2521,predicted,106,1029,1
+2522,predicted value,29,91,2
+2523,predicting,115,808,1
+2524,prediction,364,3507,1
+2525,prediction accuracy,19,112,2
+2526,prediction control,38,56,2
+2527,prediction data,69,152,2
+2528,prediction method,391,481,2
+2529,prediction method based,148,177,3
+2530,prediction module,62,239,2
+2531,prediction precision,12,192,2
+2532,prediction result,98,531,2
+2533,prediction value,32,102,2
+2534,predictive,140,381,1
+2535,predictive control,31,44,2
+2536,predictive maintenance,71,187,2
+2537,prefabricated,36,42,1
+2538,preliminary,57,137,1
+2539,premise,5,136,1
+2540,preprocessed,60,269,1
+2541,preprocessed data,42,74,2
+2542,preprocessing,43,827,1
+2543,preprocessing module,38,97,2
+2544,presentation,33,118,1
+2545,presented,33,107,1
+2546,preset,88,1331,1
+2547,preset threshold,18,127,2
+2548,preset threshold value,15,114,3
+2549,preset time,31,96,2
+2550,press,19,23,1
+2551,pressing,31,39,1
+2552,pressure,179,477,1
+2553,prevented,13,161,1
+2554,prevention,72,177,1
+2555,preventive,33,49,1
+2556,previous,31,103,1
+2557,price,24,35,1
+2558,primary,43,89,1
+2559,primitive,25,32,1
+2560,principle,29,94,1
+2561,printing,56,59,1
+2562,priority,77,250,1
+2563,privacy,39,79,1
+2564,probability,106,471,1
+2565,probability distribution,33,76,2
+2566,probe,41,48,1
+2567,procedure,55,94,1
+2568,process based,62,123,2
+2569,process control,48,98,2
+2570,process data,51,133,2
+2571,process digital,40,56,2
+2572,process monitoring,42,53,2
+2573,process optimization,70,117,2
+2574,process optimization method,39,39,3
+2575,process parameter,142,313,2
+2576,process parameter optimization,30,36,3
+2577,process simulation,53,84,2
+2578,processed,61,358,1
+2579,processed data,30,60,2
+2580,processing data,32,64,2
+2581,processing efficiency,30,81,2
+2582,processing equipment,26,32,2
+2583,processing layer,36,47,2
+2584,processing method based,39,41,3
+2585,processing module,113,367,2
+2586,processing process,34,75,2
+2587,processing quality,22,25,2
+2588,processing unit,67,123,2
+2589,processor,163,244,1
+2590,product quality,28,125,2
+2591,production,811,1811,1
+2592,production control,32,39,2
+2593,production data,60,141,2
+2594,production efficiency,23,279,2
+2595,production equipment,56,122,2
+2596,production line,444,641,2
+2597,production line based,32,52,3
+2598,production line digital,38,59,3
+2599,production line equipment,23,34,3
+2600,production line operation,24,34,3
+2601,production management,43,76,2
+2602,production operation,37,56,2
+2603,production plan,31,51,2
+2604,production process,115,361,2
+2605,production scheduling,44,85,2
+2606,production state,30,50,2
+2607,production workshop,34,48,2
+2608,productivity,33,45,1
+2609,professional,35,52,1
+2610,profile,35,64,1
+2611,program,189,402,1
+2612,program product,82,118,2
+2613,programmable,31,53,1
+2614,programming,37,87,1
+2615,progress,79,178,1
+2616,project,155,349,1
+2617,projection,42,137,1
+2618,prolonged,19,106,1
+2619,promoted,22,102,1
+2620,prompt,39,92,1
+2621,propagation,91,280,1
+2622,propagation path,29,59,2
+2623,property,85,193,1
+2624,proportion,38,110,1
+2625,prospective,28,73,1
+2626,protection,129,324,1
+2627,protective,28,30,1
+2628,protocol,78,281,1
+2629,prototype,39,59,1
+2630,proxy,37,88,1
+2631,public,47,88,1
+2632,pulse,31,54,1
+2633,pump,146,222,1
+2634,pump station,52,57,2
+2635,pumping,18,18,1
+2636,puncture,8,8,1
+2637,purification,25,33,1
+2638,purpose,33,114,1
+2639,push,27,63,1
+2640,pushing,41,105,1
+2641,qualified,26,54,1
+2642,quality,306,1259,1
+2643,quality control,41,71,2
+2644,quality data,36,59,2
+2645,quality detection,31,46,2
+2646,quality evaluation,41,61,2
+2647,quality prediction,49,65,2
+2648,quality tracing,28,35,2
+2649,quantification,24,109,1
+2650,quantified,11,98,1
+2651,quantifying,14,66,1
+2652,quantitative,53,264,1
+2653,quantitative evaluation,19,81,2
+2654,quantitatively,18,78,1
+2655,quantity,117,381,1
+2656,quantum,28,37,1
+2657,query,60,114,1
+2658,queue,36,70,1
+2659,quick,30,68,1
+2660,quickly,34,390,1
+2661,rack,28,33,1
+2662,radar,59,137,1
+2663,radial,26,42,1
+2664,radiation,38,65,1
+2665,radio,50,58,1
+2666,rail,110,144,1
+2667,rail transit,51,67,2
+2668,railway,69,71,1
+2669,rainfall,36,61,1
+2670,random,42,135,1
+2671,range,87,513,1
+2672,rapid,72,363,1
+2673,rapidly,23,171,1
+2674,rate,114,913,1
+2675,ratio,45,178,1
+2676,raw,42,81,1
+2677,ray,27,49,1
+2678,reach,21,176,1
+2679,reaction,44,89,1
+2680,reactive,16,21,1
+2681,reactor,32,35,1
+2682,read,27,68,1
+2683,readable,60,80,1
+2684,readable storage,51,62,2
+2685,readable storage medium,48,62,3
+2686,reading,24,125,1
+2687,real data,36,91,2
+2688,real environment,36,69,2
+2689,real equipment,35,38,2
+2690,real estate,11,13,2
+2691,real object,37,46,2
+2692,real physical,33,63,2
+2693,real scene,30,132,2
+2694,real space,39,42,2
+2695,real time based,20,92,3
+2696,real vehicle,25,29,2
+2697,real world,52,93,2
+2698,real-time control,38,54,2
+2699,real-time data,169,860,2
+2700,real-time digital,47,66,2
+2701,real-time dynamic,25,89,2
+2702,real-time interaction,25,99,2
+2703,real-time mapping,28,153,2
+2704,real-time monitoring,144,687,2
+2705,real-time monitoring data,38,120,3
+2706,real-time monitoring method,38,38,3
+2707,real-time operation,103,340,2
+2708,real-time operation data,76,210,3
+2709,real-time optimization,37,54,2
+2710,real-time performance,24,444,2
+2711,real-time prediction,38,57,2
+2712,real-time rendering,31,44,2
+2713,real-time sensing,27,87,2
+2714,real-time simulation,63,170,2
+2715,real-time state,54,223,2
+2716,real-time state data,37,50,3
+2717,real-time synchronization,25,75,2
+2718,real-time updating,36,63,2
+2719,real-time working,30,51,2
+2720,real-world,36,37,1
+2721,reality,134,352,1
+2722,realiz,32,334,1
+2723,realize,30,836,1
+2724,realized based,20,79,2
+2725,realizing,88,709,1
+2726,realizing real-time,19,69,2
+2727,reason,33,68,1
+2728,reasonable,15,142,1
+2729,reasoning,62,233,1
+2730,receive,95,444,1
+2731,received,83,449,1
+2732,receiving,173,831,1
+2733,recognition,117,453,1
+2734,recognized,18,183,1
+2735,recognizing,26,89,1
+2736,recommendation,64,93,1
+2737,reconstructed,22,88,1
+2738,reconstructing,9,133,1
+2739,reconstruction,149,487,1
+2740,reconstruction method,57,59,2
+2741,record,65,285,1
+2742,recorded,41,100,1
+2743,recording,55,252,1
+2744,reduce,33,144,1
+2745,reduced,31,2050,1
+2746,reduced-order,43,106,1
+2747,reduces,27,86,1
+2748,reducing,32,151,1
+2749,redundancy,26,83,1
+2750,redundant,27,68,1
+2751,reference,138,628,1
+2752,refined,31,147,1
+2753,reflect,22,169,1
+2754,reflected,12,215,1
+2755,reflecting,33,179,1
+2756,refrigeration,19,26,1
+2757,region,166,487,1
+2758,regional,53,134,1
+2759,registration,54,197,1
+2760,regression,27,78,1
+2761,regulating,29,66,1
+2762,regulation,290,634,1
+2763,rehabilitation,33,33,1
+2764,rehearsal,52,134,1
+2765,reinforcement,166,466,1
+2766,reinforcement learning,157,431,2
+2767,reinforcement learning algorithm,15,95,3
+2768,relation,97,820,1
+2769,relationship,105,610,1
+2770,relative,42,132,1
+2771,relatively,26,109,1
+2772,relay,33,44,1
+2773,relay protection,15,18,2
+2774,release,29,79,1
+2775,relevant,42,65,1
+2776,reliability,68,961,1
+2777,reliable,16,272,1
+2778,relic,13,15,1
+2779,remaining,36,104,1
+2780,remarkably,9,710,1
+2781,remarkably improved,7,576,2
+2782,remarkably reduced,17,75,2
+2783,remote,181,438,1
+2784,remote control,47,91,2
+2785,remote monitoring,43,73,2
+2786,remote operation,34,38,2
+2787,remote sensing,32,52,2
+2788,remotely,39,84,1
+2789,removal,35,61,1
+2790,rendered,29,68,1
+2791,rendering,209,506,1
+2792,rendering method,44,47,2
+2793,renewable,23,33,1
+2794,renewable energy,22,31,2
+2795,repair,53,123,1
+2796,repairing,40,46,1
+2797,repeated,25,102,1
+2798,replaced,23,67,1
+2799,replacement,40,65,1
+2800,report,80,306,1
+2801,represent,49,119,1
+2802,representation,123,300,1
+2803,represented,32,63,1
+2804,representing,77,304,1
+2805,reproduction,29,53,1
+2806,request,152,306,1
+2807,required,34,240,1
+2808,requirement,81,976,1
+2809,rescue,38,48,1
+2810,reservoir,84,97,1
+2811,residual,173,585,1
+2812,residual error,59,180,2
+2813,residual life,52,133,2
+2814,residual life prediction,29,64,3
+2815,resistance,54,139,1
+2816,resolution,32,72,1
+2817,resource,287,888,1
+2818,resource allocation,60,165,2
+2819,resource management,33,53,2
+2820,resource scheduling,53,115,2
+2821,resource scheduling method,24,24,3
+2822,resource utilization,15,107,2
+2823,resource utilization rate,23,72,3
+2824,resources,98,517,1
+2825,respond,28,73,1
+2826,response,163,1380,1
+2827,response data,43,88,2
+2828,response speed,17,96,2
+2829,response time,21,58,2
+2830,responsible,34,91,1
+2831,restoration,42,61,1
+2832,result data,42,72,2
+2833,retrieval,30,63,1
+2834,return,26,74,1
+2835,reverse,39,202,1
+2836,reversely,12,99,1
+2837,reward,21,74,1
+2838,rfid,37,44,1
+2839,rhythm,28,59,1
+2840,rice,10,10,1
+2841,rigid,25,54,1
+2842,rigidity,31,60,1
+2843,ring,55,83,1
+2844,rise,23,38,1
+2845,risk,338,1567,1
+2846,risk assessment,62,186,2
+2847,risk early,39,111,2
+2848,risk early warning,37,111,3
+2849,risk identification,24,43,2
+2850,risk index,40,71,2
+2851,risk level,44,121,2
+2852,risk management,33,41,2
+2853,risk prediction,48,102,2
+2854,river,55,77,1
+2855,river channel,18,27,2
+2856,road,210,325,1
+2857,road condition,26,36,2
+2858,road network,37,48,2
+2859,road section,35,43,2
+2860,road surface,18,25,2
+2861,roadway,31,39,1
+2862,roaming,18,21,1
+2863,robot,461,556,1
+2864,robot based,37,38,2
+2865,robot control,35,47,2
+2866,robot digital,43,56,2
+2867,robot digital twinning,28,34,3
+2868,robust,31,49,1
+2869,robustness,12,216,1
+2870,rock,59,80,1
+2871,rod,97,176,1
+2872,role,37,59,1
+2873,roller,37,52,1
+2874,rolling,74,179,1
+2875,rolling bearing,23,24,2
+2876,room,120,158,1
+2877,root,49,139,1
+2878,root cause,33,73,2
+2879,rotary,39,48,1
+2880,rotate,25,71,1
+2881,rotating,88,215,1
+2882,rotating speed,32,91,2
+2883,rotation,38,97,1
+2884,rotor,39,47,1
+2885,roughness,25,26,1
+2886,round,21,42,1
+2887,route,98,195,1
+2888,routing,47,76,1
+2889,rule,128,717,1
+2890,rule base,32,59,2
+2891,run,42,123,1
+2892,running,117,462,1
+2893,running state,53,269,2
+2894,rural,18,20,1
+2895,s1,21,703,1
+2896,s2,18,687,1
+2897,s3,19,646,1
+2898,s4,11,519,1
+2899,s5,15,328,1
+2900,s6,11,178,1
+2901,s7,22,87,1
+2902,safe,32,325,1
+2903,safe operation,28,70,2
+2904,safety,299,1841,1
+2905,safety control,23,32,2
+2906,safety early,39,60,2
+2907,safety early warning,33,60,3
+2908,safety evaluation,30,45,2
+2909,safety hazard,28,63,2
+2910,safety management,45,122,2
+2911,safety monitoring,69,144,2
+2912,safety risk,38,98,2
+2913,safety state,34,44,2
+2914,safety threshold,23,57,2
+2915,sample,162,412,1
+2916,sample data,36,57,2
+2917,sample set,33,41,2
+2918,sampling,73,275,1
+2919,sand,44,49,1
+2920,sand table,32,35,2
+2921,satellite,78,121,1
+2922,saved,27,150,1
+2923,scale,57,170,1
+2924,scaling,29,42,1
+2925,scanner,29,47,1
+2926,scanning,88,249,1
+2927,scanning device,31,32,2
+2928,scenario,33,37,1
+2929,scene,406,2245,1
+2930,scene based,32,72,2
+2931,scene construction,47,85,2
+2932,scene construction method,24,26,3
+2933,scene data,33,60,2
+2934,scene information,23,34,2
+2935,scene simulation,27,47,2
+2936,scheduling,499,1130,1
+2937,scheduling decision,27,59,2
+2938,scheduling instruction,27,65,2
+2939,scheduling method,226,247,2
+2940,scheduling method based,66,73,3
+2941,scheduling module,35,80,2
+2942,scheduling optimization,50,89,2
+2943,scheduling optimization method,26,26,3
+2944,scheduling scheme,77,172,2
+2945,scheduling strategy,55,144,2
+2946,scheme,203,1886,1
+2947,scheme based,23,83,2
+2948,scientific,17,153,1
+2949,scientificity,30,71,1
+2950,score,111,256,1
+2951,scoring,39,68,1
+2952,screen,90,234,1
+2953,screened,27,133,1
+2954,screening,53,368,1
+2955,screw,36,62,1
+2956,script,41,64,1
+2957,sea,46,69,1
+2958,sealing,23,33,1
+2959,seam,36,44,1
+2960,seamless,29,52,1
+2961,search,47,158,1
+2962,searching,33,92,1
+2963,seat,34,51,1
+2964,secondary,58,156,1
+2965,secondly,6,162,1
+2966,section,129,295,1
+2967,secure,31,46,1
+2968,security,169,405,1
+2969,seepage,27,35,1
+2970,segment,56,114,1
+2971,segmentation,47,157,1
+2972,segmented,37,72,1
+2973,select,33,113,1
+2974,selected,70,356,1
+2975,selecting,40,348,1
+2976,selection,81,246,1
+2977,self-adaptive,119,563,1
+2978,self-adaptive control,37,48,2
+2979,self-evolution,31,66,1
+2980,self-healing,35,41,1
+2981,self-learning,35,62,1
+2982,self-optimization,33,46,1
+2983,semantic,164,387,1
+2984,semiconductor,32,39,1
+2985,send,47,234,1
+2986,sending,45,399,1
+2987,sense,37,64,1
+2988,sensed,25,78,1
+2989,sensing,209,1322,1
+2990,sensing data,97,283,2
+2991,sensing device,29,39,2
+2992,sensing information,31,37,2
+2993,sensing layer,57,119,2
+2994,sensing module,48,143,2
+2995,sensing network,26,73,2
+2996,sensing unit,33,50,2
+2997,sensitive,31,68,1
+2998,sensitivity,45,134,1
+2999,sensor,270,2045,1
+3000,sensor array,29,62,2
+3001,sensor data,110,328,2
+3002,sensor group,32,44,2
+3003,sensor network,26,146,2
+3004,sent,45,327,1
+3005,separated,19,64,1
+3006,separation,35,80,1
+3007,sequence,176,1563,1
+3008,sequence data,42,147,2
+3009,sequence prediction,29,61,2
+3010,sequences,23,67,1
+3011,sequentially,15,122,1
+3012,series,35,125,1
+3013,serve,24,242,1
+3014,service,394,1333,1
+3015,service data,33,44,2
+3016,service layer,41,90,2
+3017,service life,65,267,2
+3018,service life prediction,30,49,3
+3019,service module,40,59,2
+3020,service platform,40,48,2
+3021,services,67,196,1
+3022,servo,42,81,1
+3023,set,253,2337,1
+3024,set based,16,74,2
+3025,setting,109,600,1
+3026,settlement,35,41,1
+3027,sewage,50,51,1
+3028,sewage treatment,30,31,2
+3029,shadow,37,44,1
+3030,shaft,81,150,1
+3031,shape,62,164,1
+3032,shared,37,67,1
+3033,sharing,46,154,1
+3034,shelf,20,28,1
+3035,shell,74,99,1
+3036,shield,32,35,1
+3037,shield tunneling,18,18,2
+3038,shielding,32,67,1
+3039,ship,210,251,1
+3040,ship lock,10,11,2
+3041,ship power,20,20,2
+3042,shock,22,27,1
+3043,shooting,35,70,1
+3044,shop,17,17,1
+3045,short,30,88,1
+3046,short-term,29,85,1
+3047,shortened,15,243,1
+3048,shutdown,17,90,1
+3049,significance,34,89,1
+3050,similar,38,105,1
+3051,similarity,56,143,1
+3052,simplification,32,44,1
+3053,simplified,48,115,1
+3054,simulate,36,374,1
+3055,simulated,111,652,1
+3056,simulating,75,642,1
+3057,simulation based,39,87,2
+3058,simulation calculation,43,133,2
+3059,simulation data,113,326,2
+3060,simulation deduction,49,139,2
+3061,simulation engine,39,71,2
+3062,simulation environment,38,103,2
+3063,simulation method,342,396,2
+3064,simulation method based,93,113,3
+3065,simulation modeling,32,56,2
+3066,simulation module,87,245,2
+3067,simulation operation,64,165,2
+3068,simulation optimization,49,91,2
+3069,simulation optimization method,24,24,3
+3070,simulation parameter,31,39,2
+3071,simulation platform,57,100,2
+3072,simulation prediction,34,94,2
+3073,simulation process,24,75,2
+3074,simulation result,98,476,2
+3075,simulation scene,35,57,2
+3076,simulation software,32,63,2
+3077,simulation technology,31,66,2
+3078,simulation test,51,73,2
+3079,simulation training,33,41,2
+3080,simulation unit,42,52,2
+3081,simulation verification,30,143,2
+3082,simulator,58,77,1
+3083,single,53,372,1
+3084,sintering,12,13,1
+3085,site,187,454,1
+3086,situation,108,432,1
+3087,situation awareness,27,38,2
+3088,size,62,233,1
+3089,skeleton,37,57,1
+3090,skill,31,43,1
+3091,skin,24,26,1
+3092,slab,18,18,1
+3093,sleeve,32,46,1
+3094,slice,36,51,1
+3095,sliding,62,182,1
+3096,slope,58,81,1
+3097,smaller,22,79,1
+3098,smart,279,425,1
+3099,smart city,81,107,2
+3100,smart factory,49,56,2
+3101,smart park,50,56,2
+3102,smelting,24,24,1
+3103,smoke,21,27,1
+3104,smooth,25,96,1
+3105,snapshot,35,51,1
+3106,soft,40,56,1
+3107,software,118,440,1
+3108,soil,70,127,1
+3109,solar,32,39,1
+3110,solid,55,130,1
+3111,solution,96,427,1
+3112,sorting,49,141,1
+3113,sound,49,66,1
+3114,source,170,562,1
+3115,sources,49,167,1
+3116,space,363,1982,1
+3117,space coordinate,21,90,2
+3118,space data,28,58,2
+3119,space-time,131,481,1
+3120,space-time alignment,15,78,2
+3121,spacecraft,25,28,1
+3122,spaces,36,59,1
+3123,sparse,25,79,1
+3124,spatial,172,543,1
+3125,spatial data,35,40,2
+3126,spatial information,32,40,2
+3127,spatial position,27,74,2
+3128,spatio-temporal,36,81,1
+3129,spatio-temporal data,27,34,2
+3130,special,37,95,1
+3131,specific,77,393,1
+3132,specifically,38,273,1
+3133,specification,44,121,1
+3134,specified,46,100,1
+3135,spectrum,49,130,1
+3136,speed,112,704,1
+3137,spindle,28,32,1
+3138,spinning,15,15,1
+3139,splicing,22,54,1
+3140,splitting,27,93,1
+3141,spot,36,74,1
+3142,spraying,43,51,1
+3143,spring,25,44,1
+3144,square,24,62,1
+3145,stability,74,749,1
+3146,stable,24,324,1
+3147,stable operation,12,111,2
+3148,stacking,35,55,1
+3149,stage,134,451,1
+3150,stamping,25,25,1
+3151,standard,147,520,1
+3152,standardization,21,125,1
+3153,standardized,66,322,1
+3154,standardized data,37,66,2
+3155,start,27,65,1
+3156,started,32,68,1
+3157,starting,48,217,1
+3158,starting point,26,51,2
+3159,state change,23,122,2
+3160,state data,211,655,2
+3161,state detection,31,41,2
+3162,state estimation,32,70,2
+3163,state evaluation,77,190,2
+3164,state evaluation method,32,34,3
+3165,state evolution,29,62,2
+3166,state information,105,263,2
+3167,state mapping,34,63,2
+3168,state monitoring,156,385,2
+3169,state monitoring method,79,89,3
+3170,state parameter,73,182,2
+3171,state prediction,79,180,2
+3172,state prediction method,31,34,3
+3173,state sensing,37,49,2
+3174,state sequence,30,40,2
+3175,state simulation,27,36,2
+3176,state space,25,73,2
+3177,state synchronization,34,59,2
+3178,state transition,34,56,2
+3179,state vector,50,110,2
+3180,static,131,494,1
+3181,static data,31,49,2
+3182,station,396,640,1
+3183,station based,31,42,2
+3184,station digital,29,41,2
+3185,station equipment,26,37,2
+3186,station operation,35,43,2
+3187,statistic,30,90,1
+3188,statistical,43,135,1
+3189,status,59,76,1
+3190,steady-state,23,43,1
+3191,steam,36,42,1
+3192,steam turbine,16,19,2
+3193,steel,164,197,1
+3194,steel bar,15,16,2
+3195,steel structure,37,37,2
+3196,steelmaking,12,13,1
+3197,stereoscopic,19,23,1
+3198,stiffness,31,46,1
+3199,stop,27,57,1
+3200,storage,472,1618,1
+3201,storage battery,19,27,2
+3202,storage equipment,25,32,2
+3203,storage medium,395,531,2
+3204,storage module,53,138,2
+3205,storage power,35,40,2
+3206,storage power station,31,34,3
+3207,storage tank,22,24,2
+3208,storage unit,38,73,2
+3209,store,62,205,1
+3210,stored,71,342,1
+3211,storing,55,527,1
+3212,strain,55,119,1
+3213,strategy,216,1730,1
+3214,strategy based,23,113,2
+3215,strategy generation,30,52,2
+3216,strategy optimization,21,70,2
+3217,stratum,28,38,1
+3218,stream,105,266,1
+3219,streaming,27,37,1
+3220,strength,40,118,1
+3221,stress,184,449,1
+3222,stress distribution,26,56,2
+3223,stress field,39,65,2
+3224,string,17,22,1
+3225,strip,35,43,1
+3226,strong,31,114,1
+3227,structural,136,432,1
+3228,structure based,31,53,2
+3229,structure data,33,56,2
+3230,structure digital,32,38,2
+3231,structure health,31,50,2
+3232,structure parameter,32,60,2
+3233,structured,47,183,1
+3234,student,46,63,1
+3235,sub,8,8,1
+3236,sub-model,68,102,1
+3237,sub-module,34,37,1
+3238,sub-region,33,36,1
+3239,subject,59,74,1
+3240,subjected,26,301,1
+3241,subsequent,22,230,1
+3242,subset,32,42,1
+3243,substation,205,230,1
+3244,substation digital,33,46,2
+3245,substation equipment,26,34,2
+3246,substrate,31,36,1
+3247,subsystem,157,198,1
+3248,subway,28,32,1
+3249,sudden,16,104,1
+3250,suggestion,47,195,1
+3251,superposition,20,63,1
+3252,supervision,96,157,1
+3253,supervision method,37,38,2
+3254,supply,259,456,1
+3255,supply chain,49,59,2
+3256,supply pipe,22,29,2
+3257,supply pipe network,21,28,3
+3258,support,134,1069,1
+3259,supported,18,219,1
+3260,supporting,107,264,1
+3261,suppression,37,66,1
+3262,surface,204,638,1
+3263,surgical,18,19,1
+3264,surrounding,54,152,1
+3265,surrounding environment,32,55,2
+3266,surrounding rock,28,32,2
+3267,survey,24,32,1
+3268,surveying,19,33,1
+3269,suspension,29,34,1
+3270,swarm,24,126,1
+3271,swarm optimization,19,70,2
+3272,switch,68,119,1
+3273,switch cabinet,20,21,2
+3274,switching,55,204,1
+3275,synchronization,165,745,1
+3276,synchronization method,57,59,2
+3277,synchronized,34,167,1
+3278,synchronizing,35,160,1
+3279,synchronous,105,565,1
+3280,synchronous motor,18,18,2
+3281,synchronously,14,459,1
+3282,synthetic,36,38,1
+3283,table,152,305,1
+3284,tag,46,88,1
+3285,tail,29,65,1
+3286,taken,19,110,1
+3287,taking,50,681,1
+3288,tank,59,76,1
+3289,target,475,2448,1
+3290,target area,59,111,2
+3291,target building,28,37,2
+3292,target data,46,60,2
+3293,target detection,32,52,2
+3294,target digital,48,77,2
+3295,target digital twin,29,46,3
+3296,target equipment,50,75,2
+3297,target object,74,106,2
+3298,target operation,33,39,2
+3299,target power,23,39,2
+3300,target scene,28,33,2
+3301,target vehicle,25,28,2
+3302,targeted,14,123,1
+3303,task,296,814,1
+3304,task execution,28,56,2
+3305,task scheduling,33,45,2
+3306,task unloading,24,28,2
+3307,teaching,86,121,1
+3308,technical scheme,14,330,2
+3309,technical support,15,124,2
+3310,techniques,53,57,1
+3311,technological,31,98,1
+3312,technological parameter,35,59,2
+3313,technology,268,2834,1
+3314,telescopic,31,40,1
+3315,temperature,306,975,1
+3316,temperature control,39,48,2
+3317,temperature data,32,89,2
+3318,temperature distribution,27,51,2
+3319,temperature field,95,216,2
+3320,temperature sensor,30,56,2
+3321,template,64,123,1
+3322,temporary,34,53,1
+3323,tension,30,43,1
+3324,tensor,42,93,1
+3325,term,26,74,1
+3326,terminal equipment,45,66,2
+3327,terrain,58,111,1
+3328,test,361,669,1
+3329,test bed,22,26,2
+3330,test data,50,96,2
+3331,test method,68,72,2
+3332,test platform,25,31,2
+3333,test result,31,65,2
+3334,tested,40,87,1
+3335,testing,108,252,1
+3336,text,53,93,1
+3337,texture,47,88,1
+3338,theoretical,70,188,1
+3339,theory,25,106,1
+3340,thermal,233,467,1
+3341,thermal error,17,17,2
+3342,thermal field,27,34,2
+3343,thermal power,36,42,2
+3344,thermal power plant,21,21,3
+3345,thermodynamic,29,118,1
+3346,thickness,47,88,1
+3347,thin-wall,20,20,1
+3348,thing equipment,42,52,2
+3349,thing platform,30,30,2
+3350,thread,26,31,1
+3351,threaded,17,33,1
+3352,threat,36,46,1
+3353,three-dimensional,423,2625,1
+3354,three-dimensional coordinate,27,53,2
+3355,three-dimensional data,31,46,2
+3356,three-dimensional digital,131,265,2
+3357,three-dimensional digital twin,41,73,3
+3358,three-dimensional digital twinborn,34,79,3
+3359,three-dimensional digital twinning,57,97,3
+3360,three-dimensional dynamic,37,40,2
+3361,three-dimensional geometric,39,94,2
+3362,three-dimensional modeling,41,212,2
+3363,three-dimensional point,45,91,2
+3364,three-dimensional point cloud,43,87,3
+3365,three-dimensional reconstruction,43,75,2
+3366,three-dimensional scene,89,184,2
+3367,three-dimensional simulation,43,63,2
+3368,three-dimensional space,35,113,2
+3369,three-dimensional virtual,51,82,2
+3370,three-dimensional visual,61,165,2
+3371,three-dimensional visualization,40,135,2
+3372,three-layer,21,59,1
+3373,three-level,24,56,1
+3374,three-phase,25,31,1
+3375,threshold,70,1041,1
+3376,threshold value,60,669,2
+3377,time based,13,111,2
+3378,time delay,59,169,2
+3379,time domain,23,78,2
+3380,time interval,32,61,2
+3381,time period,79,233,2
+3382,time point,32,70,2
+3383,time sequence,134,782,2
+3384,time sequence data,39,135,3
+3385,time sequence prediction,28,59,3
+3386,time series,31,49,2
+3387,time window,29,120,2
+3388,time-frequency,25,42,1
+3389,time-space,19,84,1
+3390,time-varying,40,84,1
+3391,timeliness,11,195,1
+3392,timely,27,190,1
+3393,timestamp,37,129,1
+3394,tire,11,11,1
+3395,to-be-detected,46,56,1
+3396,to-be-monitored,28,36,1
+3397,to-be-processed,28,42,1
+3398,to-be-tested,24,26,1
+3399,tobacco,13,13,1
+3400,tolerance,29,72,1
+3401,tool,235,452,1
+3402,tool digital,27,37,2
+3403,topographic,32,54,1
+3404,topological,95,364,1
+3405,topological graph,31,66,2
+3406,topological structure,26,102,2
+3407,topology,110,339,1
+3408,torque,33,59,1
+3409,total,72,275,1
+3410,total-factor,30,54,1
+3411,touch,31,39,1
+3412,toughness,29,37,1
+3413,tourist,20,21,1
+3414,tower,77,100,1
+3415,tower crane,24,24,2
+3416,traceability,46,184,1
+3417,traceable,30,53,1
+3418,tracing,71,234,1
+3419,track,169,501,1
+3420,tracking,81,293,1
+3421,traction,31,44,1
+3422,traditional,42,891,1
+3423,traditional method,14,107,2
+3424,traffic,272,453,1
+3425,traffic data,32,38,2
+3426,traffic flow,56,88,2
+3427,traffic information,23,25,2
+3428,traffic management,27,41,2
+3429,traffic scene,32,37,2
+3430,train,63,154,1
+3431,trained,51,401,1
+3432,training,317,1192,1
+3433,training data,51,125,2
+3434,training data set,32,46,3
+3435,training method,61,66,2
+3436,training sample,30,49,2
+3437,training set,27,52,2
+3438,trajectory,101,243,1
+3439,transaction,46,59,1
+3440,transfer,140,340,1
+3441,transfer learning,41,75,2
+3442,transform,32,81,1
+3443,transformation,101,272,1
+3444,transformation equipment,36,38,2
+3445,transformer,260,327,1
+3446,transformer area,14,14,2
+3447,transformer substation,157,191,2
+3448,transient,46,141,1
+3449,transit,54,72,1
+3450,transition,40,105,1
+3451,transmission,272,1123,1
+3452,transmission channel,27,41,2
+3453,transmission line,58,70,2
+3454,transmission module,53,131,2
+3455,transmit,49,273,1
+3456,transmitted,38,402,1
+3457,transmitting,59,550,1
+3458,transparent,29,51,1
+3459,transport,42,57,1
+3460,transportation,96,184,1
+3461,travel,39,44,1
+3462,treatment process,39,44,2
+3463,tree,69,167,1
+3464,trend,93,534,1
+3465,trend prediction,33,56,2
+3466,trial,28,88,1
+3467,triangular,28,36,1
+3468,trigger,45,205,1
+3469,triggered,14,179,1
+3470,triggering,25,303,1
+3471,trolley,25,31,1
+3472,troubleshooting,33,44,1
+3473,truck,17,19,1
+3474,truly,24,74,1
+3475,truss,15,15,1
+3476,tube,34,43,1
+3477,tuning,32,54,1
+3478,tunnel,150,172,1
+3479,tunnel construction,34,39,2
+3480,tunnel digital,26,30,2
+3481,tunneling,41,47,1
+3482,turbine,119,130,1
+3483,turbine generator,27,30,2
+3484,twin application,52,74,2
+3485,twin architecture,33,39,2
+3486,twin base,35,41,2
+3487,twin based,117,167,2
+3488,twin basin,22,23,2
+3489,twin channel,16,16,2
+3490,twin city,62,67,2
+3491,twin cloud,29,36,2
+3492,twin construction,66,89,2
+3493,twin construction method,38,38,3
+3494,twin control,39,44,2
+3495,twin device,26,30,2
+3496,twin drive,72,80,2
+3497,twin driving,30,48,2
+3498,twin edge,15,20,2
+3499,twin energy,26,27,2
+3500,twin engine,47,77,2
+3501,twin environment,63,134,2
+3502,twin equipment,36,43,2
+3503,twin factory,42,48,2
+3504,twin hydraulic,30,31,2
+3505,twin information,29,38,2
+3506,twin intelligent,51,59,2
+3507,twin management,60,82,2
+3508,twin map,26,29,2
+3509,twin mapping,27,57,2
+3510,twin modeling,239,488,2
+3511,twin modeling method,176,191,3
+3512,twin modeling module,26,58,3
+3513,twin module,57,133,2
+3514,twin monitoring,42,49,2
+3515,twin network,89,123,2
+3516,twin object,37,43,2
+3517,twin operation,48,60,2
+3518,twin platform,235,407,2
+3519,twin power,51,71,2
+3520,twin power grid,33,40,3
+3521,twin production,30,37,2
+3522,twin production line,21,26,3
+3523,twin scene,70,139,2
+3524,twin server,34,40,2
+3525,twin service,44,56,2
+3526,twin simulation,131,230,2
+3527,twin smart,32,34,2
+3528,twin space,68,107,2
+3529,twin state,32,74,2
+3530,twin three-dimensional,50,79,2
+3531,twin vehicle,19,20,2
+3532,twin virtual,69,154,2
+3533,twin water,24,33,2
+3534,twin workshop,65,75,2
+3535,twin-based,188,235,1
+3536,twin-driven,187,232,1
+3537,twinborn data,49,132,2
+3538,twinborn layer,26,67,2
+3539,twinborn modeling,27,129,2
+3540,twinborn platform,25,80,2
+3541,twinborn scene,34,109,2
+3542,twinborn simulation,41,195,2
+3543,twinborn technology,18,221,2
+3544,twinning application,47,88,2
+3545,twinning construction,101,168,2
+3546,twinning construction method,72,74,3
+3547,twinning control,33,56,2
+3548,twinning data,41,138,2
+3549,twinning driven,23,47,2
+3550,twinning dynamic,33,45,2
+3551,twinning environment,29,57,2
+3552,twinning intelligent,34,51,2
+3553,twinning layer,31,54,2
+3554,twinning management,33,45,2
+3555,twinning mapping,30,56,2
+3556,twinning method,282,318,2
+3557,twinning method based,39,42,3
+3558,twinning modeling,62,254,2
+3559,twinning modeling method,33,79,3
+3560,twinning modeling module,28,61,3
+3561,twinning module,51,170,2
+3562,twinning monitoring,38,44,2
+3563,twinning optimization,26,27,2
+3564,twinning platform,27,121,2
+3565,twinning processing,29,32,2
+3566,twinning real-time,27,34,2
+3567,twinning scene,76,194,2
+3568,twinning simulation,40,128,2
+3569,twinning space,31,46,2
+3570,twinning state,28,63,2
+3571,twinning technology,288,1121,2
+3572,twinning three-dimensional,30,61,2
+3573,twinning virtual,46,107,2
+3574,twinning-based,187,903,1
+3575,twinning-based power,34,67,2
+3576,twinning-oriented,72,88,1
+3577,two-dimensional,98,227,1
+3578,two-way,30,83,1
+3579,type,227,1151,1
+3580,typical,33,64,1
+3581,ua,27,35,1
+3582,ue,27,27,1
+3583,ui,29,36,1
+3584,ultrasonic,38,56,1
+3585,uncertain,25,41,1
+3586,uncertainty,55,171,1
+3587,und,22,22,1
+3588,underground,92,152,1
+3589,underground pipe,17,19,2
+3590,understanding,36,62,1
+3591,underwater,57,69,1
+3592,unified,82,531,1
+3593,uniform,29,62,1
+3594,uniformly,14,86,1
+3595,unique,40,125,1
+3596,unit based,29,48,2
+3597,unity,39,116,1
+3598,universal,33,51,1
+3599,universe,33,38,1
+3600,unknown,32,49,1
+3601,unloading,51,76,1
+3602,unmanned,266,392,1
+3603,unmanned aerial,187,262,2
+3604,unmanned aerial vehicle,189,261,3
+3605,unmanned ship,17,19,2
+3606,unmanned vehicle,21,22,2
+3607,unreal,26,32,1
+3608,update,82,559,1
+3609,updated,86,802,1
+3610,updated digital,28,74,2
+3611,updating,147,1673,1
+3612,updating method,64,69,2
+3613,updating module,36,96,2
+3614,upgrading,33,59,1
+3615,upload,26,64,1
+3616,uploaded,30,116,1
+3617,uploading,25,140,1
+3618,urban,216,304,1
+3619,urban digital,23,24,2
+3620,urban rail,24,28,2
+3621,user experience,29,100,2
+3622,user interaction,41,65,2
+3623,user interface,58,99,2
+3624,user terminal,50,68,2
+3625,utilization efficiency,19,96,2
+3626,utilization rate,20,196,2
+3627,vacuum,24,27,1
+3628,value,189,2102,1
+3629,values,125,423,1
+3630,valve,81,141,1
+3631,variable,117,424,1
+3632,variation,34,55,1
+3633,vector,211,734,1
+3634,vehicle,599,979,1
+3635,vehicle based,28,50,2
+3636,vehicle cluster,18,21,2
+3637,vehicle digital,47,64,2
+3638,vehicle digital twin,25,38,3
+3639,vehicle-mounted,41,53,1
+3640,velocity,47,109,1
+3641,ventilation,51,72,1
+3642,verification,200,988,1
+3643,verification method,77,79,2
+3644,verification module,37,76,2
+3645,verification result,38,58,2
+3646,verified,21,168,1
+3647,verifying,31,215,1
+3648,version,47,84,1
+3649,vertical,40,83,1
+3650,vessel,37,38,1
+3651,vibration,160,397,1
+3652,vibration data,29,49,2
+3653,vibration signal,39,104,2
+3654,video,164,339,1
+3655,video data,40,56,2
+3656,video monitoring,36,60,2
+3657,video stream,41,65,2
+3658,view,63,177,1
+3659,view angle,34,52,2
+3660,virtual data,39,56,2
+3661,virtual debugging,51,59,2
+3662,virtual digital,41,90,2
+3663,virtual entity,56,89,2
+3664,virtual environment,69,226,2
+3665,virtual equipment,32,42,2
+3666,virtual layer,31,34,2
+3667,virtual mapping,37,84,2
+3668,virtual network,22,25,2
+3669,virtual object,40,51,2
+3670,virtual operation,33,45,2
+3671,virtual power,30,41,2
+3672,virtual power plant,25,26,3
+3673,virtual production,39,53,2
+3674,virtual production line,35,41,3
+3675,virtual reality,63,132,2
+3676,virtual representation,32,36,2
+3677,virtual scene,72,173,2
+3678,virtual sensor,35,43,2
+3679,virtual simulation,88,237,2
+3680,virtual space,131,373,2
+3681,virtual test,29,37,2
+3682,virtual twin,34,54,2
+3683,virtual workshop,30,42,2
+3684,virtual world,42,52,2
+3685,virtual-real,206,743,1
+3686,virtual-real fusion,45,82,2
+3687,virtual-real interaction,51,133,2
+3688,virtual-real linkage,27,50,2
+3689,virtual-real mapping,34,141,2
+3690,virtual-real synchronization,35,96,2
+3691,virtual-real synchronous,28,43,2
+3692,virtualization,41,47,1
+3693,visible,24,35,1
+3694,vision,67,153,1
+3695,visual,284,1489,1
+3696,visual angle,32,60,2
+3697,visual display,39,213,2
+3698,visual interaction,36,69,2
+3699,visual interface,34,81,2
+3700,visual management,52,85,2
+3701,visual monitoring,46,111,2
+3702,visual operation,26,32,2
+3703,visualization,245,844,1
+3704,visualization method,74,83,2
+3705,visualization module,43,112,2
+3706,visualized,30,64,1
+3707,visualizing,38,59,1
+3708,visually,36,342,1
+3709,visually displayed,27,82,2
+3710,voice,42,68,1
+3711,voltage,88,215,1
+3712,volume,46,174,1
+3713,voxel,39,46,1
+3714,vr,50,79,1
+3715,vulnerability,26,29,1
+3716,waiting,31,45,1
+3717,wall,92,180,1
+3718,warehouse,145,195,1
+3719,warehouse management,50,61,2
+3720,warehousing,54,79,1
+3721,warning,322,1447,1
+3722,warning information,26,149,2
+3723,warning method,198,204,2
+3724,warning method based,66,72,3
+3725,warning module,27,137,2
+3726,warning signal,17,74,2
+3727,warning threshold,21,48,2
+3728,waste,59,199,1
+3729,water,508,818,1
+3730,water affair,37,42,2
+3731,water circulation,12,12,2
+3732,water conservancy,121,184,2
+3733,water conservancy project,37,68,3
+3734,water flow,33,61,2
+3735,water level,57,109,2
+3736,water pump,22,33,2
+3737,water quality,50,69,2
+3738,water resource,28,38,2
+3739,water supply,55,72,2
+3740,water treatment,19,21,2
+3741,water turbine,9,9,2
+3742,waterlogging,14,15,1
+3743,wave,63,139,1
+3744,waveform,31,53,1
+3745,way,35,93,1
+3746,weak,39,125,1
+3747,wear,71,113,1
+3748,wearable,29,31,1
+3749,weather,48,131,1
+3750,web,52,80,1
+3751,weight,124,583,1
+3752,weighted,29,207,1
+3753,weighting,16,71,1
+3754,welding,110,127,1
+3755,welding process,36,48,2
+3756,welding robot,20,21,2
+3757,welding seam,21,21,2
+3758,wharf,33,33,1
+3759,wheel,41,64,1
+3760,whole-process,43,134,1
+3761,wide,28,87,1
+3762,widely,22,75,1
+3763,wind,187,257,1
+3764,wind field,18,23,2
+3765,wind power,89,114,2
+3766,wind power plant,38,42,3
+3767,wind speed,26,66,2
+3768,wind turbine,41,45,2
+3769,wind turbine generator,26,29,3
+3770,winding,32,42,1
+3771,window,70,273,1
+3772,wire,49,65,1
+3773,wireless,104,226,1
+3774,wireless communication,58,105,2
+3775,wireless network,30,40,2
+3776,wiring,33,40,1
+3777,work,107,465,1
+3778,work order,26,54,2
+3779,worker,57,182,1
+3780,workflow,42,46,1
+3781,working,174,1530,1
+3782,working condition,175,875,2
+3783,working condition data,35,70,3
+3784,working condition parameter,31,52,3
+3785,working efficiency,22,158,2
+3786,working environment,35,57,2
+3787,working face,29,33,2
+3788,working state,43,135,2
+3789,workload,41,81,1
+3790,workpiece,94,161,1
+3791,workshop,300,374,1
+3792,workshop digital,34,39,2
+3793,workshop production,39,58,2
+3794,world,118,263,1
+3795,writing,29,112,1
+3796,yard,35,37,1
+3797,yes,21,104,1
+3798,yield,30,102,1
+3799,zone,44,58,1

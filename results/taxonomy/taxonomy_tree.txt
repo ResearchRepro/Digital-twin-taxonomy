@@ -1,0 +1,221 @@
+└─ ROOT | Digital Twin (all connected terms) | 3739 terms | 16490 overlapping docs
+   ├─ D01 | vehicle / layer | 1844 terms | 16182 overlapping docs
+   ├─ D02 | fault / construction | 709 terms | 12661 overlapping docs
+   │  ├─ D02.1 | life / health | 250 terms | 7684 overlapping docs
+   │  │  ├─ D02.1.1 | health / evaluation | 85 terms | 3253 overlapping docs
+   │  │  │  ├─ D02.1.1.1 | evaluation method based / state evaluation | 17 terms | 733 overlapping docs
+   │  │  │  ├─ D02.1.1.2 | assessment method / risk | 13 terms | 585 overlapping docs
+   │  │  │  ├─ D02.1.1.3 | evaluation index / comprehensive | 13 terms | 751 overlapping docs
+   │  │  │  ├─ D02.1.1.4 | health state / health management | 11 terms | 464 overlapping docs
+   │  │  │  ├─ D02.1.1.5 | performance prediction / performance evaluation | 10 terms | 516 overlapping docs
+   │  │  │  ├─ D02.1.1.6 | confidence coefficient / factor | 8 terms | 512 overlapping docs
+   │  │  │  └─ D02.1.1.R | Residual / unclassified terms | 13 terms | 489 overlapping docs
+   │  │  ├─ D02.1.2 | finite element / stress | 62 terms | 2580 overlapping docs
+   │  │  │  ├─ D02.1.2.1 | stress / strain | 19 terms | 836 overlapping docs
+   │  │  │  ├─ D02.1.2.2 | feature vector / high-fidelity | 13 terms | 699 overlapping docs
+   │  │  │  ├─ D02.1.2.3 | bayesian / propagation | 12 terms | 568 overlapping docs
+   │  │  │  ├─ D02.1.2.4 | finite element simulation / order reduction | 9 terms | 492 overlapping docs
+   │  │  │  ├─ D02.1.2.5 | calculation method / simulation calculation | 7 terms | 316 overlapping docs
+   │  │  │  └─ D02.1.2.R | Residual / unclassified terms | 2 terms | 51 overlapping docs
+   │  │  ├─ D02.1.3 | life cycle / prediction method | 61 terms | 2744 overlapping docs
+   │  │  │  ├─ D02.1.3.1 | prediction method based / state prediction | 14 terms | 859 overlapping docs
+   │  │  │  ├─ D02.1.3.2 | life prediction / residual | 13 terms | 676 overlapping docs
+   │  │  │  ├─ D02.1.3.3 | fatigue / damage | 12 terms | 437 overlapping docs
+   │  │  │  ├─ D02.1.3.4 | life cycle / cycle management | 11 terms | 510 overlapping docs
+   │  │  │  ├─ D02.1.3.5 | management method based / intelligent management method | 6 terms | 629 overlapping docs
+   │  │  │  └─ D02.1.3.R | Residual / unclassified terms | 5 terms | 289 overlapping docs
+   │  │  ├─ D02.1.4 | digital twinning method / characteristic | 40 terms | 1736 overlapping docs
+   │  │  │  ├─ D02.1.4.1 | digital twinning method / twinning method based | 9 terms | 496 overlapping docs
+   │  │  │  ├─ D02.1.4.2 | wave / sea | 8 terms | 298 overlapping docs
+   │  │  │  ├─ D02.1.4.3 | characteristic data / characteristic parameter | 7 terms | 333 overlapping docs
+   │  │  │  ├─ D02.1.4.4 | response data / dynamic response | 6 terms | 258 overlapping docs
+   │  │  │  └─ D02.1.4.R | Residual / unclassified terms | 10 terms | 491 overlapping docs
+   │  │  └─ D02.1.R | Residual / unclassified terms | 2 terms | 41 overlapping docs
+   │  ├─ D02.2 | maintenance / monitoring method | 141 terms | 5094 overlapping docs
+   │  │  ├─ D02.2.1 | monitoring method / state monitoring | 51 terms | 2535 overlapping docs
+   │  │  │  ├─ D02.2.1.1 | state monitoring method / monitoring method based | 13 terms | 1065 overlapping docs
+   │  │  │  ├─ D02.2.1.2 | equipment operation / operation state | 11 terms | 593 overlapping docs
+   │  │  │  ├─ D02.2.1.3 | abnormal data / abnormal event | 9 terms | 386 overlapping docs
+   │  │  │  ├─ D02.2.1.4 | online monitoring / on-line | 6 terms | 295 overlapping docs
+   │  │  │  └─ D02.2.1.R | Residual / unclassified terms | 12 terms | 632 overlapping docs
+   │  │  ├─ D02.2.2 | transformer / substation | 22 terms | 879 overlapping docs
+   │  │  ├─ D02.2.3 | time sequence / sequence data | 21 terms | 781 overlapping docs
+   │  │  │  ├─ D02.2.3.1 | time sequence / sequence data | 12 terms | 447 overlapping docs
+   │  │  │  ├─ D02.2.3.2 | dynamic evolution / state evolution | 7 terms | 336 overlapping docs
+   │  │  │  └─ D02.2.3.R | Residual / unclassified terms | 2 terms | 30 overlapping docs
+   │  │  ├─ D02.2.4 | maintenance method / predictive maintenance | 20 terms | 903 overlapping docs
+   │  │  ├─ D02.2.5 | operation data / real-time operation | 14 terms | 706 overlapping docs
+   │  │  ├─ D02.2.6 | trend / judgment | 9 terms | 364 overlapping docs
+   │  │  └─ D02.2.R | Residual / unclassified terms | 4 terms | 72 overlapping docs
+   │  ├─ D02.3 | fault / diagnosis | 111 terms | 3615 overlapping docs
+   │  │  ├─ D02.3.1 | fault prediction method / equipment fault | 20 terms | 965 overlapping docs
+   │  │  ├─ D02.3.2 | detection method based / fault detection | 18 terms | 760 overlapping docs
+   │  │  ├─ D02.3.3 | diagnosis method / fault diagnosis | 17 terms | 663 overlapping docs
+   │  │  ├─ D02.3.4 | bearing fault / rolling | 14 terms | 515 overlapping docs
+   │  │  ├─ D02.3.5 | domain / transfer learning | 13 terms | 565 overlapping docs
+   │  │  ├─ D02.3.6 | identification method based / parameter identification | 10 terms | 411 overlapping docs
+   │  │  └─ D02.3.R | Residual / unclassified terms | 19 terms | 666 overlapping docs
+   │  ├─ D02.4 | construction method / bridge | 87 terms | 2588 overlapping docs
+   │  │  ├─ D02.4.1 | construction site / progress | 20 terms | 953 overlapping docs
+   │  │  │  ├─ D02.4.1.1 | construction management / construction process | 10 terms | 739 overlapping docs
+   │  │  │  ├─ D02.4.1.2 | construction site / intelligent construction | 6 terms | 281 overlapping docs
+   │  │  │  └─ D02.4.1.R | Residual / unclassified terms | 4 terms | 146 overlapping docs
+   │  │  ├─ D02.4.2 | bridge digital twin / bridge construction | 14 terms | 363 overlapping docs
+   │  │  ├─ D02.4.3 | digital twinning construction / twinning construction method | 13 terms | 796 overlapping docs
+   │  │  ├─ D02.4.4 | steel / bar | 9 terms | 299 overlapping docs
+   │  │  ├─ D02.4.5 | tower crane / hoisting | 9 terms | 312 overlapping docs
+   │  │  ├─ D02.4.6 | digital twin construction / twin construction method | 6 terms | 160 overlapping docs
+   │  │  └─ D02.4.R | Residual / unclassified terms | 16 terms | 487 overlapping docs
+   │  ├─ D02.5 | early warning / warning method | 58 terms | 1684 overlapping docs
+   │  │  ├─ D02.5.1 | early warning / warning method | 27 terms | 937 overlapping docs
+   │  │  ├─ D02.5.2 | safety early warning / safety monitoring | 17 terms | 597 overlapping docs
+   │  │  ├─ D02.5.3 | potential safety hazard / potential energy | 6 terms | 132 overlapping docs
+   │  │  └─ D02.5.R | Residual / unclassified terms | 8 terms | 225 overlapping docs
+   │  ├─ D02.6 | fully mechanized / coal mining | 47 terms | 1046 overlapping docs
+   │  │  ├─ D02.6.1 | tunnel / rock | 12 terms | 340 overlapping docs
+   │  │  ├─ D02.6.2 | shield tunneling / drilling | 11 terms | 308 overlapping docs
+   │  │  ├─ D02.6.3 | fully mechanized coal / mechanized coal mining | 8 terms | 40 overlapping docs
+   │  │  ├─ D02.6.4 | heading machine / machine based | 6 terms | 96 overlapping docs
+   │  │  └─ D02.6.R | Residual / unclassified terms | 10 terms | 429 overlapping docs
+   │  └─ D02.7 | working condition parameter / working condition data | 15 terms | 536 overlapping docs
+   ├─ D03 | production line / scheduling | 478 terms | 9821 overlapping docs
+   │  ├─ D03.1 | optimization method / control method | 165 terms | 4983 overlapping docs
+   │  │  ├─ D03.1.1 | control method based / regulation | 48 terms | 2422 overlapping docs
+   │  │  │  ├─ D03.1.1.1 | control method / regulation | 22 terms | 1414 overlapping docs
+   │  │  │  │  ├─ D03.1.1.1.1 | control method based / control instruction | 11 terms | 1060 overlapping docs
+   │  │  │  │  ├─ D03.1.1.1.2 | intelligent regulation / dynamic regulation | 6 terms | 363 overlapping docs
+   │  │  │  │  └─ D03.1.1.1.R | Residual / unclassified terms | 5 terms | 217 overlapping docs
+   │  │  │  ├─ D03.1.1.2 | optimal control / strategy | 14 terms | 763 overlapping docs
+   │  │  │  ├─ D03.1.1.3 | self-adaptive control / adaptive | 8 terms | 384 overlapping docs
+   │  │  │  └─ D03.1.1.R | Residual / unclassified terms | 4 terms | 224 overlapping docs
+   │  │  ├─ D03.1.2 | optimization method based / parameter optimization | 37 terms | 1380 overlapping docs
+   │  │  │  ├─ D03.1.2.1 | optimization method based / process optimization | 25 terms | 1077 overlapping docs
+   │  │  │  ├─ D03.1.2.2 | parameter optimization method / process parameter | 7 terms | 290 overlapping docs
+   │  │  │  └─ D03.1.2.R | Residual / unclassified terms | 5 terms | 194 overlapping docs
+   │  │  ├─ D03.1.3 | forming / molding | 24 terms | 686 overlapping docs
+   │  │  │  ├─ D03.1.3.1 | forming process / forging | 13 terms | 443 overlapping docs
+   │  │  │  ├─ D03.1.3.2 | injection molding / mold | 6 terms | 155 overlapping docs
+   │  │  │  └─ D03.1.3.R | Residual / unclassified terms | 5 terms | 154 overlapping docs
+   │  │  ├─ D03.1.4 | quality / tracing | 19 terms | 683 overlapping docs
+   │  │  ├─ D03.1.5 | continuous casting / aluminum | 11 terms | 262 overlapping docs
+   │  │  ├─ D03.1.6 | digital twinning-based / adjustment | 9 terms | 524 overlapping docs
+   │  │  └─ D03.1.R | Residual / unclassified terms | 17 terms | 419 overlapping docs
+   │  ├─ D03.2 | production line / manufacturing | 97 terms | 2801 overlapping docs
+   │  │  ├─ D03.2.1 | production process / industrial production | 21 terms | 1100 overlapping docs
+   │  │  │  ├─ D03.2.1.1 | production data / production equipment | 12 terms | 917 overlapping docs
+   │  │  │  ├─ D03.2.1.2 | production process / process monitoring | 7 terms | 302 overlapping docs
+   │  │  │  └─ D03.2.1.R | Residual / unclassified terms | 2 terms | 48 overlapping docs
+   │  │  ├─ D03.2.2 | production line / line based | 20 terms | 889 overlapping docs
+   │  │  ├─ D03.2.3 | manufacturing / additive | 17 terms | 595 overlapping docs
+   │  │  ├─ D03.2.4 | repairing / repair | 10 terms | 356 overlapping docs
+   │  │  ├─ D03.2.5 | welding seam / welding process | 9 terms | 380 overlapping docs
+   │  │  ├─ D03.2.6 | production line digital / line digital twinning | 6 terms | 132 overlapping docs
+   │  │  └─ D03.2.R | Residual / unclassified terms | 14 terms | 325 overlapping docs
+   │  ├─ D03.3 | scheduling method / workshop | 90 terms | 3166 overlapping docs
+   │  │  ├─ D03.3.1 | warehouse / logistic | 19 terms | 714 overlapping docs
+   │  │  │  ├─ D03.3.1.1 | warehouse management / warehousing | 8 terms | 268 overlapping docs
+   │  │  │  ├─ D03.3.1.2 | intelligent logistic / transportation | 7 terms | 385 overlapping docs
+   │  │  │  └─ D03.3.1.R | Residual / unclassified terms | 4 terms | 161 overlapping docs
+   │  │  ├─ D03.3.2 | scheme / group | 16 terms | 909 overlapping docs
+   │  │  ├─ D03.3.3 | scheduling method based / scheduling scheme | 15 terms | 652 overlapping docs
+   │  │  ├─ D03.3.4 | digital twin workshop / physical workshop | 11 terms | 379 overlapping docs
+   │  │  ├─ D03.3.5 | collaborative management / collaborative scheduling | 11 terms | 555 overlapping docs
+   │  │  ├─ D03.3.6 | scheduling optimization method / shop | 8 terms | 322 overlapping docs
+   │  │  └─ D03.3.R | Residual / unclassified terms | 10 terms | 349 overlapping docs
+   │  ├─ D03.4 | numerical control / tool | 77 terms | 2349 overlapping docs
+   │  │  ├─ D03.4.1 | correction method / calibration | 17 terms | 712 overlapping docs
+   │  │  ├─ D03.4.2 | curved surface / polishing | 15 terms | 524 overlapping docs
+   │  │  ├─ D03.4.3 | compensation / error | 13 terms | 608 overlapping docs
+   │  │  ├─ D03.4.4 | machine tool / numerical control machine | 12 terms | 382 overlapping docs
+   │  │  ├─ D03.4.5 | cutting / wear | 9 terms | 360 overlapping docs
+   │  │  ├─ D03.4.6 | machining process / numerical control machining | 9 terms | 302 overlapping docs
+   │  │  └─ D03.4.R | Residual / unclassified terms | 2 terms | 61 overlapping docs
+   │  ├─ D03.5 | simulation method / digital twinning simulation | 18 terms | 769 overlapping docs
+   │  ├─ D03.6 | particle swarm / swarm optimization | 9 terms | 241 overlapping docs
+   │  ├─ D03.7 | optical / fiber | 7 terms | 265 overlapping docs
+   │  ├─ D03.8 | digital twin-driven / digital twinning driven | 6 terms | 322 overlapping docs
+   │  └─ D03.R | Residual / unclassified terms | 9 terms | 162 overlapping docs
+   ├─ D04 | power / water | 469 terms | 9115 overlapping docs
+   │  ├─ D04.1 | heat / temperature | 136 terms | 3917 overlapping docs
+   │  │  ├─ D04.1.1 | temperature / heat | 35 terms | 1403 overlapping docs
+   │  │  │  ├─ D04.1.1.1 | temperature field / temperature sensor | 13 terms | 532 overlapping docs
+   │  │  │  ├─ D04.1.1.2 | thermal field / inertia | 7 terms | 426 overlapping docs
+   │  │  │  ├─ D04.1.1.3 | heat dissipation / cooling | 7 terms | 362 overlapping docs
+   │  │  │  └─ D04.1.1.R | Residual / unclassified terms | 8 terms | 387 overlapping docs
+   │  │  ├─ D04.1.2 | gas / pipeline | 21 terms | 1017 overlapping docs
+   │  │  │  ├─ D04.1.2.1 | pressure / valve | 11 terms | 524 overlapping docs
+   │  │  │  ├─ D04.1.2.2 | gas pipeline / natural gas | 7 terms | 473 overlapping docs
+   │  │  │  └─ D04.1.2.R | Residual / unclassified terms | 3 terms | 139 overlapping docs
+   │  │  ├─ D04.1.3 | fuel cell / diesel engine | 20 terms | 697 overlapping docs
+   │  │  │  ├─ D04.1.3.1 | fuel cell / hydrogen | 7 terms | 271 overlapping docs
+   │  │  │  ├─ D04.1.3.2 | concentration / pollution | 7 terms | 251 overlapping docs
+   │  │  │  └─ D04.1.3.3 | diesel engine / combustion | 6 terms | 219 overlapping docs
+   │  │  ├─ D04.1.4 | pipe network / supply | 17 terms | 669 overlapping docs
+   │  │  ├─ D04.1.5 | air conditioner / room | 16 terms | 553 overlapping docs
+   │  │  ├─ D04.1.6 | sewage treatment / tank | 13 terms | 368 overlapping docs
+   │  │  ├─ D04.1.7 | blast furnace / heating furnace | 7 terms | 162 overlapping docs
+   │  │  └─ D04.1.8 | switch cabinet / high-voltage | 7 terms | 231 overlapping docs
+   │  ├─ D04.2 | water / conservancy | 81 terms | 1982 overlapping docs
+   │  │  ├─ D04.2.1 | crop / growth | 23 terms | 488 overlapping docs
+   │  │  │  ├─ D04.2.1.1 | crop / growth | 11 terms | 302 overlapping docs
+   │  │  │  ├─ D04.2.1.2 | farm / pig | 7 terms | 142 overlapping docs
+   │  │  │  └─ D04.2.1.R | Residual / unclassified terms | 5 terms | 98 overlapping docs
+   │  │  ├─ D04.2.2 | basin / drainage | 22 terms | 576 overlapping docs
+   │  │  │  ├─ D04.2.2.1 | flood control / water level | 11 terms | 411 overlapping docs
+   │  │  │  ├─ D04.2.2.2 | drainage basin / digital twin basin | 6 terms | 151 overlapping docs
+   │  │  │  └─ D04.2.2.R | Residual / unclassified terms | 5 terms | 116 overlapping docs
+   │  │  ├─ D04.2.3 | hydraulic engineering / conservancy | 18 terms | 710 overlapping docs
+   │  │  │  ├─ D04.2.3.1 | hydraulic engineering operation / engineering digital | 9 terms | 473 overlapping docs
+   │  │  │  ├─ D04.2.3.2 | water conservancy / conservancy project | 7 terms | 328 overlapping docs
+   │  │  │  └─ D04.2.3.R | Residual / unclassified terms | 2 terms | 30 overlapping docs
+   │  │  ├─ D04.2.4 | water affair / intelligent water | 14 terms | 601 overlapping docs
+   │  │  └─ D04.2.R | Residual / unclassified terms | 4 terms | 116 overlapping docs
+   │  ├─ D04.3 | power grid / power distribution | 71 terms | 2509 overlapping docs
+   │  │  ├─ D04.3.1 | electric power communication / communication network | 21 terms | 1431 overlapping docs
+   │  │  ├─ D04.3.2 | power distribution network / network fault | 18 terms | 737 overlapping docs
+   │  │  ├─ D04.3.3 | power grid digital / grid digital twin | 15 terms | 519 overlapping docs
+   │  │  ├─ D04.3.4 | power transmission line / transformation equipment | 9 terms | 379 overlapping docs
+   │  │  └─ D04.3.R | Residual / unclassified terms | 8 terms | 196 overlapping docs
+   │  ├─ D04.4 | station / battery | 64 terms | 1615 overlapping docs
+   │  │  ├─ D04.4.1 | battery / lithium | 13 terms | 305 overlapping docs
+   │  │  ├─ D04.4.2 | digital twin intelligent / pump | 11 terms | 286 overlapping docs
+   │  │  ├─ D04.4.3 | photovoltaic power generation / photovoltaic power station | 10 terms | 266 overlapping docs
+   │  │  ├─ D04.4.4 | storage power station / energy storage power | 8 terms | 302 overlapping docs
+   │  │  ├─ D04.4.5 | hydropower station / station equipment | 7 terms | 442 overlapping docs
+   │  │  ├─ D04.4.6 | charging pile / charging station | 6 terms | 150 overlapping docs
+   │  │  └─ D04.4.R | Residual / unclassified terms | 9 terms | 233 overlapping docs
+   │  ├─ D04.5 | energy consumption / building | 60 terms | 2175 overlapping docs
+   │  │  ├─ D04.5.1 | renewable energy / energy management | 11 terms | 669 overlapping docs
+   │  │  ├─ D04.5.2 | data center / cold | 9 terms | 354 overlapping docs
+   │  │  ├─ D04.5.3 | energy consumption optimization / consumption data | 9 terms | 347 overlapping docs
+   │  │  ├─ D04.5.4 | building digital twin / building digital twinning | 8 terms | 506 overlapping docs
+   │  │  ├─ D04.5.5 | carbon emission / accounting | 7 terms | 279 overlapping docs
+   │  │  ├─ D04.5.6 | load prediction / load data | 6 terms | 385 overlapping docs
+   │  │  └─ D04.5.R | Residual / unclassified terms | 10 terms | 256 overlapping docs
+   │  ├─ D04.6 | wind / power plant | 33 terms | 877 overlapping docs
+   │  │  ├─ D04.6.1 | wind turbine / turbine generator | 9 terms | 229 overlapping docs
+   │  │  ├─ D04.6.2 | power plant / thermal power | 9 terms | 342 overlapping docs
+   │  │  ├─ D04.6.3 | wind power plant / offshore wind | 8 terms | 266 overlapping docs
+   │  │  └─ D04.6.R | Residual / unclassified terms | 7 terms | 194 overlapping docs
+   │  ├─ D04.7 | multi-physic field / field coupling | 19 terms | 495 overlapping docs
+   │  └─ D04.R | Residual / unclassified terms | 5 terms | 136 overlapping docs
+   ├─ D05 | plate / fixedly | 147 terms | 3638 overlapping docs
+   │  ├─ D05.1 | fixedly / plate | 79 terms | 2098 overlapping docs
+   │  │  ├─ D05.1.1 | fixedly / rod | 20 terms | 741 overlapping docs
+   │  │  │  ├─ D05.1.1.1 | fixedly / installed | 8 terms | 287 overlapping docs
+   │  │  │  ├─ D05.1.1.2 | rod / limiting | 8 terms | 287 overlapping docs
+   │  │  │  └─ D05.1.1.R | Residual / unclassified terms | 4 terms | 339 overlapping docs
+   │  │  ├─ D05.1.2 | groove / wall | 20 terms | 633 overlapping docs
+   │  │  ├─ D05.1.3 | screw / gear | 13 terms | 432 overlapping docs
+   │  │  ├─ D05.1.4 | monitoring device / cleaning | 11 terms | 377 overlapping docs
+   │  │  ├─ D05.1.5 | mounting / plate | 9 terms | 467 overlapping docs
+   │  │  └─ D05.1.6 | display screen / touch | 6 terms | 220 overlapping docs
+   │  ├─ D05.2 | rotating / speed | 15 terms | 525 overlapping docs
+   │  ├─ D05.3 | permanent magnet / magnet synchronous | 15 terms | 385 overlapping docs
+   │  ├─ D05.4 | scanning device / digital twin scene | 12 terms | 469 overlapping docs
+   │  ├─ D05.5 | digital twin drive / digital twin driving | 10 terms | 270 overlapping docs
+   │  ├─ D05.6 | circuit / breaker | 7 terms | 205 overlapping docs
+   │  └─ D05.R | Residual / unclassified terms | 9 terms | 346 overlapping docs
+   ├─ D06 | modeling method / digital twin modeling | 58 terms | 1917 overlapping docs
+   ├─ D07 | s3 / s4 | 7 terms | 79 overlapping docs
+   └─ DR | Residual / unclassified terms | 27 terms | 353 overlapping docs
